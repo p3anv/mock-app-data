@@ -1,0 +1,212 @@
+[
+  {
+    "paragraph": "",
+    "question": "The weather is ______ hence it is ______ in the room.",
+    "options": ["dry, damp", "humid, dry", "dry, wet", "humid, damp", "damp, wet"],
+    "correct": 3,
+    "explanation": "Humid weather often causes the indoors to become damp. The cause-and-effect relationship makes 'humid, damp' the most logical choice."
+  },
+  {
+    "paragraph": "",
+    "question": "While we cannot actually control the weather or understand all of its nonlinear details, we can ______ it reasonably well, adapt to it, and even ______ for it.",
+    "options": ["assimilate, conform", "estimate, vouch", "justify, reshape", "predict, prepare", "forecast, vote"],
+    "correct": 3,
+    "explanation": "We cannot control the weather, but we can 'predict' it (forecast it) and 'prepare' for it (get ready for its effects)."
+  },
+  {
+    "paragraph": "",
+    "question": "He was ______ as he was ______ by what he saw.",
+    "options": ["speechful, shocked", "speechful, surprised", "speechful, marveled", "speechless, shocking", "speechless, shocked"],
+    "correct": 4,
+    "explanation": "Being 'speechless' means being unable to speak, usually due to a strong emotion like being 'shocked'."
+  },
+  {
+    "paragraph": "",
+    "question": "It has been clear from the beginning that the Sochi Olympics, which ______ everything that the terrorists ______ would be a likely target.",
+    "options": ["personifies, embody", "represents, assail", "exemplifies, support", "epitomizes, oppose", "symbolizes, fight"],
+    "correct": 3,
+    "explanation": "'Epitomizes' means to be a perfect example of something. The Olympics represent everything terrorists 'oppose' (are against)."
+  },
+  {
+    "paragraph": "",
+    "question": "The first, and the most ______ advantage of mass surveillance is a ______ reduction in crime.",
+    "options": ["obvious, drastic", "striking, overwhelming", "ominous, sharp", "conspicuous, passive", "perspicacious, fast"],
+    "correct": 0,
+    "explanation": "The most 'obvious' (clear) advantage is a 'drastic' (severe/extreme) reduction in crime."
+  },
+  {
+    "paragraph": "",
+    "question": "Arms races are made worse by a ______ phenomenon, whereby each side ______ the actions of the other as a provocation.",
+    "options": ["strange, enacts", "static, deciphers", "psychological, interprets", "physiological, exemplifies", "remarkable, translates"],
+    "correct": 2,
+    "explanation": "A 'psychological' phenomenon where each side 'interprets' (understands/views) the other's actions as a threat."
+  },
+  {
+    "paragraph": "",
+    "question": "Quick, decisive responses are ______ with competency: they command ______",
+    "options": ["replete, hesitation", "relative, power", "associated, respect", "affiliated, subordination", "rife, fear"],
+    "correct": 2,
+    "explanation": "Quick responses are 'associated' (linked) with competency and they command 'respect' from others."
+  },
+  {
+    "paragraph": "",
+    "question": "Automobiles have gone from mechanical ______ of limited complexity to computational ______ on wheels",
+    "options": ["cars, ciphers", "contraptions, engines", "applications, machines", "gizmos, appliances", "contrivances, designs"],
+    "correct": 1,
+    "explanation": "Historically, cars were seen as mechanical 'contraptions' (machines), but today they are highly advanced computational 'engines' on wheels."
+  },
+  {
+    "paragraph": "",
+    "question": "If we take the idea of unity of knowledge seriously, there are some broad categories of ______ that we should try to ______ with our existing knowledge.",
+    "options": ["data, incorporate", "information, integrate", "science, distill", "outputs, disperse", "inquiry, exclude"],
+    "correct": 1,
+    "explanation": "We should try to 'integrate' (combine) new categories of 'information' with what we already know."
+  },
+  {
+    "paragraph": "",
+    "question": "He could not ______ the seriousness of the ______ of his actions.",
+    "options": ["comprehend, consequences", "comprehended, consequences", "comprise, consequences", "consequences, comprehend", "comply, comprehension"],
+    "correct": 0,
+    "explanation": "He could not 'comprehend' (understand) the 'consequences' (results/effects) of what he did."
+  },
+  {
+    "paragraph": "",
+    "question": "My visits became so ______ that the people started ______ me.",
+    "options": ["frequent, recognizing", "infrequent, recognizing", "frequency, recognizing", "frequent, recognize", "much, recognizing"],
+    "correct": 0,
+    "explanation": "Because the visits became very 'frequent' (happening often), people started 'recognizing' him."
+  },
+  {
+    "paragraph": "",
+    "question": "An expert committee constituted by the Union Home Ministry to find alternatives to pellet guns has zeroed in on potent and newly developed PAVA shells, a chilli-based less-lethal ______, which temporarily incapacitates the target and renders them ______ for several minutes.",
+    "options": ["ammunition, movable", "munition, immobile", "gun, mobile", "weapons, stationary", "mutt, unmoving"],
+    "correct": 1,
+    "explanation": "PAVA shells are a type of 'munition' (weapon/ammunition). It incapacitates the target, rendering them 'immobile' (unable to move)."
+  },
+  {
+    "paragraph": "",
+    "question": "The word ______ suggests someone who is not especially bothered about the relationship between science and ______ and who wants to get on with other things.",
+    "options": ["tacit, superstition", "brevity, mythology", "laconic, mythology", "agnostic, religion", "reticent, superstition"],
+    "correct": 3,
+    "explanation": "An 'agnostic' is a person who believes that nothing is known or can be known about the existence of God, thus not being bothered about the relationship between science and 'religion'."
+  },
+  {
+    "paragraph": "",
+    "question": "I. Researchers, clinicians or journalists who report only on ______ differences in making claims about a new idea should tell the rest of the story.\nII. Wave breaking causes an increase in water level over the bars ______ to the channel level.",
+    "options": ["passive", "creative", "relative", "rational", "imaginary"],
+    "correct": 2,
+    "explanation": "'Relative' fits both sentences perfectly: 'relative differences' (comparative differences) and 'relative to the channel level' (in relation to)."
+  },
+  {
+    "paragraph": "",
+    "question": "He believed in working hard and used to say that one can only achieve success by working ______ and ______.",
+    "options": ["soft, diligently", "slow, hard", "hard, diligently", "hard, diligence", "hard, hardly"],
+    "correct": 2,
+    "explanation": "One achieves success by working 'hard' (with effort) and 'diligently' (with careful and persistent work)."
+  },
+  {
+    "paragraph": "",
+    "question": "I. The ______ in underlying brain skills needed to think, remember and learn is normal in ageing.\nII. Despite its wealth and military might, America's ability to project political power will ______ in future years.",
+    "options": ["increase", "fall", "reduce", "downfall", "decline"],
+    "correct": 4,
+    "explanation": "'Decline' acts as both a noun and a verb here: a 'decline' in brain skills (noun) and political power will 'decline' (verb)."
+  },
+  {
+    "paragraph": "",
+    "question": "I. The seemingly absurd ______ of over a lakh of people applying to be postmen is an indication of the future.\nII. Delhi and Mumbai have emerged as the top draws in the for 2G spectrum for mobile phone services as operators ______ to pocket airwaves, which could help the government mop up upwards of Rs 40,000 crore.",
+    "options": ["haste", "surge", "hurry", "rush", "urgent"],
+    "correct": 3,
+    "explanation": "The 'rush' of people applying, and operators 'rush' to pocket airwaves."
+  },
+  {
+    "paragraph": "",
+    "question": "I. Growth of consumption, both private and government, is ______ lower than last year.\nII. India's innovation index ranking ______ declined to 66 in 2013 as compared to 64 in the previous year.",
+    "options": ["very", "marginally", "extremely", "finally", "totally"],
+    "correct": 1,
+    "explanation": "'Marginally' means slightly. Consumption is slightly lower, and the ranking slightly declined."
+  },
+  {
+    "paragraph": "",
+    "question": "I. Foreign charter aircraft flying into India will now be subject to intense safety ______ by aviation authorities here.\nII. The political system of ______ and balances is paralysing policy decision-making in the United States.",
+    "options": ["inspection", "checks", "checking", "inquiry", "audit"],
+    "correct": 1,
+    "explanation": "Safety 'checks' fit the first sentence, and 'checks and balances' is the standard phrase for the second."
+  },
+  {
+    "paragraph": "",
+    "question": "Life is bearable in part because we can so easily ______ imagining the extent of ______ across the globe.",
+    "options": ["refute, hardship", "accept, misery", "resist, suffering", "resolve, misfortune", "endure, happiness"],
+    "correct": 2,
+    "explanation": "We 'resist' (avoid) imagining the extent of 'suffering' in the world so that life remains bearable."
+  },
+  {
+    "paragraph": "",
+    "question": "With dismal level of skilled people at hand, accomplishing the ideal of the Make in India programme, which has been ______ to transform India into a global design and manufacturing hub, will be an ______ task.",
+    "options": ["create, laborious", "devious, arduous", "concocted, easy", "devised, uphill", "formed, downhill"],
+    "correct": 3,
+    "explanation": "The programme was 'devised' (planned) and will be an 'uphill' (difficult) task due to the lack of skills."
+  },
+  {
+    "paragraph": "",
+    "question": "Birdwatchers worry that snowy owls are showing up ______ and in ______.",
+    "options": ["flightless, summer", "featherless, shackles", "emaciated, distress", "scared, ease", "robust, peace"],
+    "correct": 2,
+    "explanation": "Owls showing up 'emaciated' (abnormally thin) and in 'distress' (trouble) is a cause for worry."
+  },
+  {
+    "paragraph": "",
+    "question": "It is almost ______ to witness how this monsoon has confirmed Amitav Ghosh's ______ predictions in his latest book The Great Derangement: Climate Change and the Unthinkable about extreme events being the consequence of climate change.",
+    "options": ["dreamlike, alarmingly", "stranger, notice", "weirdly, endure", "unreal, seriously", "surreal, direst"],
+    "correct": 4,
+    "explanation": "It is 'surreal' (bizarre) to witness, and it confirms his 'direst' (most serious/extreme) predictions."
+  },
+  {
+    "paragraph": "",
+    "question": "Philosophy is an inherently social activity that thrives on the ______ of viewpoints and rarely emerges from ______ interior monologue.",
+    "options": ["coagulation, banal", "colluding, platonic", "collision, unchallenged", "compliance, mundane", "modernization, trite"],
+    "correct": 2,
+    "explanation": "Philosophy thrives on the 'collision' (clash) of viewpoints and rarely comes from an 'unchallenged' (undisputed) monologue."
+  },
+  {
+    "paragraph": "",
+    "question": "The politician says his budget proposal will help eliminate the ______ inequality between the poor and the rich by increasing the taxes paid by those in the higher income ______.",
+    "options": ["pecuniary, bracket", "commercial, brace", "capitalise, category", "monetary, reputed", "finance, group"],
+    "correct": 0,
+    "explanation": "Income inequality is a 'pecuniary' (financial) issue. People earning more are in a higher income 'bracket'."
+  },
+  {
+    "paragraph": "",
+    "question": "The results of the mock election will ______ which candidate has the best chance of ______ the real election.",
+    "options": ["convey, turn", "pretend, victory", "predict, triumph", "postpone, gaining", "portend, winning"],
+    "correct": 4,
+    "explanation": "Mock results 'portend' (foreshadow/indicate) which candidate has a chance of 'winning'."
+  },
+  {
+    "paragraph": "",
+    "question": "The newspaper editor used his column to present a ______ that was a scathing ______ against the city's dishonest mayor.",
+    "options": ["tirade, struck", "onslaught, assault", "polemic, attack", "rant, fought", "argument, invasion"],
+    "correct": 2,
+    "explanation": "A 'polemic' is a strong verbal or written attack. It was a scathing 'attack' against the mayor."
+  },
+  {
+    "paragraph": "",
+    "question": "He was ______ and also ______ in nature.",
+    "options": ["eccentric, reasonable", "whimsical, eccentric", "reasonable, eccentric", "whimsical, sensible", "whimsical, reasonable"],
+    "correct": 1,
+    "explanation": "Both 'whimsical' (playfully quaint) and 'eccentric' (unconventional) describe odd or unusual behavior."
+  },
+  {
+    "paragraph": "",
+    "question": "After the votes in the ______ were counted, the city manager announced a new school would be ______.",
+    "options": ["ballot, build up", "poll, construction", "election, make", "dictatorship, fabricated", "plebiscite, built"],
+    "correct": 4,
+    "explanation": "A 'plebiscite' is a direct vote. After counting, it was announced the school would be 'built'."
+  },
+  {
+    "paragraph": "",
+    "question": "In China, quite often the summer retreat is followed by autumn ______, which, in the current circumstances, are likely to ______ the way for the induction of new faces within the country's top leadership during the 19th Party Congress.",
+    "options": ["session, paved", "plenums, pave", "assembly, makes", "meeting, made", "meet up, look"],
+    "correct": 1,
+    "explanation": "Autumn 'plenums' (formal meetings) are likely to 'pave' (prepare) the way for new leadership."
+  }
+]

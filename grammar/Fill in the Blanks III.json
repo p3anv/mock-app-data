@@ -1,0 +1,212 @@
+[
+  {
+    "paragraph": "",
+    "question": "This world is not a ______ because it contains too much crime and starvation.",
+    "options": ["perfect", "utopia", "heavenly", "godly", "ideal"],
+    "correct": 1,
+    "explanation": "A 'utopia' is an imagined place where everything is perfect. The presence of crime and starvation proves the world is not a utopia."
+  },
+  {
+    "paragraph": "",
+    "question": "The author presents a well-researched ______ of the works of Christopher Marlowe.",
+    "options": ["critic", "critique", "case", "cliche", "caricature"],
+    "correct": 1,
+    "explanation": "A 'critique' is a detailed analysis and assessment of a literary or artistic work."
+  },
+  {
+    "paragraph": "",
+    "question": "Phil showed how ______ he was when he failed to meet a critical deadline at work.",
+    "options": ["incompetent", "abet", "indefinite", "inefficiently", "able"],
+    "correct": 0,
+    "explanation": "'Incompetent' means lacking the necessary skills to do something successfully, which explains failing to meet a deadline."
+  },
+  {
+    "paragraph": "",
+    "question": "From the time of its ______ in 1935 till date, Alcoholics Anonymous has worked to help individuals stay sober.",
+    "options": ["start", "begin", "conclusion", "inception", "inert"],
+    "correct": 3,
+    "explanation": "'Inception' means the beginning or establishment of an institution or activity."
+  },
+  {
+    "paragraph": "",
+    "question": "Recent reports about the change in copyright infringement warnings on various websites have ______ anxiety among many Internet users in India.",
+    "options": ["resulted", "provoke", "stimulate", "triggered", "blocked"],
+    "correct": 3,
+    "explanation": "'Triggered' is the best fit, meaning to cause an event or situation (anxiety) to happen."
+  },
+  {
+    "paragraph": "",
+    "question": "The ______ annual losses due to floods should lead to a more integrated view of the problem, drawing upon technologies to both mitigate flooding and provide rescue and relief.",
+    "options": ["increase", "lapse", "impending", "impoverishing", "rise"],
+    "correct": 3,
+    "explanation": "'Impoverishing' means making someone poor. The annual losses due to floods are financially draining (impoverishing)."
+  },
+  {
+    "paragraph": "",
+    "question": "A newspaper article stressed that ______, fused with a strong sense of self esteem is likely to persuade Ms. Suu Kyi to strike a 'balance among powers like the US, Japan, China and India and maximise the country's interests, without completely tilting to any side'.",
+    "options": ["prioritise", "marking", "pragmatism", "prompt", "cynicism"],
+    "correct": 2,
+    "explanation": "'Pragmatism' means dealing with things sensibly and realistically, which fits the context of balancing international powers."
+  },
+  {
+    "paragraph": "",
+    "question": "South Korea, Japan, China-all three countries have hosted the Olympics before and enjoy a shared reputation for prosperity and a ______ hand at organizing major events.",
+    "options": ["clamour", "huff", "deft", "hefty", "clumsy"],
+    "correct": 2,
+    "explanation": "A 'deft' hand means skillful and quick in movement or execution, explaining their good reputation for organizing events."
+  },
+  {
+    "paragraph": "",
+    "question": "In Indian democracy's ______, the hunger-strike is a uniquely powerful weapon, immediately identifiable with demands for justice.",
+    "options": ["alight", "annals", "assimilate", "annul", "according"],
+    "correct": 1,
+    "explanation": "'Annals' means a record of events year by year; history. The phrase 'in the annals of' means in the history of."
+  },
+  {
+    "paragraph": "",
+    "question": "The mysteries of the world remain locked away, only to be ______ by some inspired men every once in a while.",
+    "options": ["denied", "unravelled", "mistaken", "unintentionally", "acquiesce"],
+    "correct": 1,
+    "explanation": "'Unravelled' means to solve or explain something complicated or puzzling."
+  },
+  {
+    "paragraph": "",
+    "question": "Despite cautionary signals from liberal sections of society to the NGOs - the Intelligence Bureau's (IB) report ______ Greenpeace and other green groups for receiving foreign funds and allegedly lowering the economic growth of the country has led to predictable consequences.",
+    "options": ["castigating", "enhancing", "enriching", "emanating", "enduring"],
+    "correct": 0,
+    "explanation": "'Castigating' means to reprimand or criticize someone severely, which matches the context of an official report criticizing an NGO."
+  },
+  {
+    "paragraph": "",
+    "question": "The Law enforcement committee was becoming caught up in issues that did not fall within its ______.",
+    "options": ["render", "regions", "remit", "rustic", "renounce"],
+    "correct": 2,
+    "explanation": "'Remit' means the task or area of activity officially assigned to an individual or organization."
+  },
+  {
+    "paragraph": "",
+    "question": "Using home remedies should never ______ one from seeking help from medical personnel.",
+    "options": ["persecute", "preclude", "pander", "prelude", "permeable"],
+    "correct": 1,
+    "explanation": "'Preclude' means to prevent from happening; make impossible. Home remedies should not prevent someone from seeing a doctor."
+  },
+  {
+    "paragraph": "",
+    "question": "Good Samaritans may choose to work with elderly people out of ______ and not compulsion.",
+    "options": ["compassionate", "arrogant", "selfishness", "altruism", "robust"],
+    "correct": 3,
+    "explanation": "'Altruism' means selfless concern for the well-being of others, which drives good Samaritans."
+  },
+  {
+    "paragraph": "",
+    "question": "Hollywood star Leonardo DiCaprio won't be hosting the fundraiser for Democratic presidential nominee Hillary Clinton, after being linked to a $3 billion Malaysian ______ scandal.",
+    "options": ["astonishment", "apathy", "steal", "bedazzlement", "embezzlement"],
+    "correct": 4,
+    "explanation": "'Embezzlement' is the theft or misappropriation of funds placed in one's trust, fitting a financial scandal."
+  },
+  {
+    "paragraph": "",
+    "question": "I would like to ______ my bad behaviour and ensure that it never happens again.",
+    "options": ["pare", "extricate", "expiate", "portend", "teign"],
+    "correct": 2,
+    "explanation": "'Expiate' means to make amends or reparation for guilt or wrongdoing."
+  },
+  {
+    "paragraph": "",
+    "question": "He tried to ______ his anger as the situation demanded a well thought out approach.",
+    "options": ["bridle", "bridal", "brooch", "broach", "apprise"],
+    "correct": 0,
+    "explanation": "'Bridle' means to bring under control, especially feelings like anger."
+  },
+  {
+    "paragraph": "",
+    "question": "I ______ this law as it is against the common man and is non-profitable.",
+    "options": ["deprecate", "hoard", "comprise", "discomfit", "deprecate"],
+    "correct": 4,
+    "explanation": "The answer key specifies option (5), which is a duplicate of 'deprecate' in the image. 'Deprecate' means to express disapproval of."
+  },
+  {
+    "paragraph": "",
+    "question": "When Mr Madan-the principal announced he would be leaving the school after thirty years, there was a ______ silence in the auditorium.",
+    "options": ["procure", "prime", "pride", "poignant", "disturb"],
+    "correct": 3,
+    "explanation": "'Poignant' means evoking a keen sense of sadness or regret, fitting the reaction to a long-time principal leaving."
+  },
+  {
+    "paragraph": "",
+    "question": "The troops were shocked by their enemy's ______ early morning attack.",
+    "options": ["timid", "defunct", "brazen", "audacity", "unabashedly"],
+    "correct": 2,
+    "explanation": "'Brazen' means bold and without shame. A brazen attack is one that is shockingly bold."
+  },
+  {
+    "paragraph": "",
+    "question": "As oil prices have ______ in recent months, the nationalised oil companies have been crying themselves hoarse that the government's reluctance to correspondingly increase prices at the pump has been devastating to their bottom lines.",
+    "options": ["reclined", "sloppy", "galloped", "increase", "rambled"],
+    "correct": 2,
+    "explanation": "'Galloped' means to increase rapidly, which fits the context of rising oil prices."
+  },
+  {
+    "paragraph": "",
+    "question": "One argument regularly ______ out against alternative fuels per se is that they are not yet cost-effective which results in ever increasing dependence on fossil fuels.",
+    "options": ["vent", "pelted", "warned", "trotted", "put"],
+    "correct": 3,
+    "explanation": "'Trotted out' is a phrasal verb meaning to be brought out and shown or mentioned repeatedly, often used for arguments."
+  },
+  {
+    "paragraph": "",
+    "question": "According to the fashion critic, the actress committed a major ______ when she wore white after Labor Day.",
+    "options": ["sin", "offense", "faulty", "solecism", "indiscretions"],
+    "correct": 3,
+    "explanation": "'Solecism' means a breach of good manners or etiquette, fitting the context of a fashion faux pas."
+  },
+  {
+    "paragraph": "",
+    "question": "The rain wouldn't ______ and thus there was no point in continuing the match.",
+    "options": ["let down", "let up", "let out", "set out", "set up"],
+    "correct": 1,
+    "explanation": "'Let up' means to stop or become less intense (referring to rain or weather)."
+  },
+  {
+    "paragraph": "",
+    "question": "If photo-ops of climbing ropes and pumping weight in gyms is going to serve as fitness certificates for our wrestlers, then the country can continue to ______ about in mediocrity.",
+    "options": ["hurry", "dwindle", "wail", "dawdle", "rapt"],
+    "correct": 3,
+    "explanation": "'Dawdle' means to waste time or move slowly, fitting the idea of lingering in mediocrity."
+  },
+  {
+    "paragraph": "",
+    "question": "Stephen Bannon, the newly appointed chief executive of Donald Trump's campaign, is a ______ opponent of the H-1B visa programme that brings thousands of Indian skilled workers to the U.S.",
+    "options": ["unabashedly", "virulent", "blatantly", "fictitious", "gallant"],
+    "correct": 1,
+    "explanation": "'Virulent' means extremely severe or bitterly hostile, which perfectly describes a strong opponent."
+  },
+  {
+    "paragraph": "",
+    "question": "When Mrinaal - the emperor reached the ______ of his power, he controlled twenty huge territories.",
+    "options": ["high", "acme", "culminate", "bottom", "base"],
+    "correct": 1,
+    "explanation": "'Acme' means the point at which someone or something is best, perfect, or most successful."
+  },
+  {
+    "paragraph": "",
+    "question": "The act which was passed in the parliament may ______ the tide of slums encroachment in the city.",
+    "options": ["slower", "open", "stem", "root", "leaf"],
+    "correct": 2,
+    "explanation": "'Stem' means to stop or restrict the flow or spread of something, like a tide."
+  },
+  {
+    "paragraph": "",
+    "question": "Bob went to hunt for the treasure, but he was on a ______ errand.",
+    "options": ["moron's", "idiot's", "fool's", "joker's", "jester's"],
+    "correct": 2,
+    "explanation": "A 'fool's errand' is a classic idiom for a task that has no hope of success."
+  },
+  {
+    "paragraph": "",
+    "question": "He had his fill ______ trouble for the day.",
+    "options": ["in", "on", "with", "of", "the"],
+    "correct": 3,
+    "explanation": "The correct idiom is to have one's fill 'of' something, meaning to have had more than enough of it."
+  }
+]

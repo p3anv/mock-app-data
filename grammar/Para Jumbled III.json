@@ -1,0 +1,184 @@
+[
+  {
+    "paragraph": "A. Then, on the other side from my window, I saw a sight I would never be able to forget: a little boy almost severed in halves, lying at an incredible angle near the track.\nB. As we crossed into the Bronx, the train unexpectedly slowed down for a few miles.\nC. The ground was covered with blood, and the boy's eyes were opened wide, strained and disbelieving in his sudden oblivion.\nD. Suddenly from out of my window I saw a large crowd near the tracks, held back by two policemen.\nE. One afternoon in late August, as the summer's sun streamed into the car and made little jumping shadows on the windows, I sat gazing out at the tenement-dwellers, who were themselves looking out of their windows from the gray crumbling buildings along the tracks of upper Manhattan.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the first sentence?",
+    "options": ["A", "B", "C", "D", "E"],
+    "correct": 4,
+    "explanation": "Answer key: (56)-5. The sequence is E-B-D-A-C. The first sentence is E."
+  },
+  {
+    "paragraph": "A. Then, on the other side from my window, I saw a sight I would never be able to forget: a little boy almost severed in halves, lying at an incredible angle near the track.\nB. As we crossed into the Bronx, the train unexpectedly slowed down for a few miles.\nC. The ground was covered with blood, and the boy's eyes were opened wide, strained and disbelieving in his sudden oblivion.\nD. Suddenly from out of my window I saw a large crowd near the tracks, held back by two policemen.\nE. One afternoon in late August, as the summer's sun streamed into the car and made little jumping shadows on the windows, I sat gazing out at the tenement-dwellers, who were themselves looking out of their windows from the gray crumbling buildings along the tracks of upper Manhattan.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the fourth sentence?",
+    "options": ["A", "E", "C", "D", "B"],
+    "correct": 0,
+    "explanation": "Answer key: (57)-1. The sequence is E-B-D-A-C. The fourth sentence is A."
+  },
+  {
+    "paragraph": "A. Then, on the other side from my window, I saw a sight I would never be able to forget: a little boy almost severed in halves, lying at an incredible angle near the track.\nB. As we crossed into the Bronx, the train unexpectedly slowed down for a few miles.\nC. The ground was covered with blood, and the boy's eyes were opened wide, strained and disbelieving in his sudden oblivion.\nD. Suddenly from out of my window I saw a large crowd near the tracks, held back by two policemen.\nE. One afternoon in late August, as the summer's sun streamed into the car and made little jumping shadows on the windows, I sat gazing out at the tenement-dwellers, who were themselves looking out of their windows from the gray crumbling buildings along the tracks of upper Manhattan.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the second sentence?",
+    "options": ["E", "A", "C", "D", "B"],
+    "correct": 4,
+    "explanation": "Answer key: (58)-5. The sequence is E-B-D-A-C. The second sentence is B."
+  },
+  {
+    "paragraph": "A. Then, on the other side from my window, I saw a sight I would never be able to forget: a little boy almost severed in halves, lying at an incredible angle near the track.\nB. As we crossed into the Bronx, the train unexpectedly slowed down for a few miles.\nC. The ground was covered with blood, and the boy's eyes were opened wide, strained and disbelieving in his sudden oblivion.\nD. Suddenly from out of my window I saw a large crowd near the tracks, held back by two policemen.\nE. One afternoon in late August, as the summer's sun streamed into the car and made little jumping shadows on the windows, I sat gazing out at the tenement-dwellers, who were themselves looking out of their windows from the gray crumbling buildings along the tracks of upper Manhattan.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the third sentence?",
+    "options": ["C", "B", "A", "D", "E"],
+    "correct": 3,
+    "explanation": "Answer key: (59)-4. The sequence is E-B-D-A-C. The third sentence is D."
+  },
+  {
+    "paragraph": "A. Then, on the other side from my window, I saw a sight I would never be able to forget: a little boy almost severed in halves, lying at an incredible angle near the track.\nB. As we crossed into the Bronx, the train unexpectedly slowed down for a few miles.\nC. The ground was covered with blood, and the boy's eyes were opened wide, strained and disbelieving in his sudden oblivion.\nD. Suddenly from out of my window I saw a large crowd near the tracks, held back by two policemen.\nE. One afternoon in late August, as the summer's sun streamed into the car and made little jumping shadows on the windows, I sat gazing out at the tenement-dwellers, who were themselves looking out of their windows from the gray crumbling buildings along the tracks of upper Manhattan.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the fifth sentence?",
+    "options": ["B", "A", "E", "D", "C"],
+    "correct": 4,
+    "explanation": "Answer key: (60)-5. The sequence is E-B-D-A-C. The fifth sentence is C."
+  },
+  {
+    "paragraph": "A. Hundreds of people, often without experience of the field, are entering the hunt to solve complex biological problems.\nB. In the past decade, big pharma has come to accept that it must look for ideas beyond its walls if companies are to continue to innovate.\nC. To reduce this inefficiency, competitors are working together on basic research in pre-competitive partnerships.\nD. The road to a new drug is littered with expensive dead ends.\nE. Costly mistakes are often hidden from view and made multiple times in different laboratories.\nF. And in an effort to screen the many compounds created each day, some companies have committed to examine the molecules without making claims over intellectual property.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the first statement of the passage?",
+    "options": ["A", "C", "D", "E", "F"],
+    "correct": 2,
+    "explanation": "Answer key: (61)-3. The correct sequence is D-E-A-B-C-F. The first statement is D."
+  },
+  {
+    "paragraph": "A. Hundreds of people, often without experience of the field, are entering the hunt to solve complex biological problems.\nB. In the past decade, big pharma has come to accept that it must look for ideas beyond its walls if companies are to continue to innovate.\nC. To reduce this inefficiency, competitors are working together on basic research in pre-competitive partnerships.\nD. The road to a new drug is littered with expensive dead ends.\nE. Costly mistakes are often hidden from view and made multiple times in different laboratories.\nF. And in an effort to screen the many compounds created each day, some companies have committed to examine the molecules without making claims over intellectual property.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the second statement of the passage?",
+    "options": ["B", "D", "A", "E", "C"],
+    "correct": 3,
+    "explanation": "Answer key: (62)-4. The correct sequence is D-E-A-B-C-F. The second statement is E."
+  },
+  {
+    "paragraph": "A. Hundreds of people, often without experience of the field, are entering the hunt to solve complex biological problems.\nB. In the past decade, big pharma has come to accept that it must look for ideas beyond its walls if companies are to continue to innovate.\nC. To reduce this inefficiency, competitors are working together on basic research in pre-competitive partnerships.\nD. The road to a new drug is littered with expensive dead ends.\nE. Costly mistakes are often hidden from view and made multiple times in different laboratories.\nF. And in an effort to screen the many compounds created each day, some companies have committed to examine the molecules without making claims over intellectual property.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the fourth statement of the passage?",
+    "options": ["B", "C", "D", "E", "F"],
+    "correct": 0,
+    "explanation": "Answer key: (63)-1. The correct sequence is D-E-A-B-C-F. The fourth statement is B."
+  },
+  {
+    "paragraph": "A. Hundreds of people, often without experience of the field, are entering the hunt to solve complex biological problems.\nB. In the past decade, big pharma has come to accept that it must look for ideas beyond its walls if companies are to continue to innovate.\nC. To reduce this inefficiency, competitors are working together on basic research in pre-competitive partnerships.\nD. The road to a new drug is littered with expensive dead ends.\nE. Costly mistakes are often hidden from view and made multiple times in different laboratories.\nF. And in an effort to screen the many compounds created each day, some companies have committed to examine the molecules without making claims over intellectual property.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the sixth statement of the passage?",
+    "options": ["E", "C", "D", "A", "F"],
+    "correct": 4,
+    "explanation": "Answer key: (64)-5. The correct sequence is D-E-A-B-C-F. The sixth statement is F."
+  },
+  {
+    "paragraph": "A. Hundreds of people, often without experience of the field, are entering the hunt to solve complex biological problems.\nB. In the past decade, big pharma has come to accept that it must look for ideas beyond its walls if companies are to continue to innovate.\nC. To reduce this inefficiency, competitors are working together on basic research in pre-competitive partnerships.\nD. The road to a new drug is littered with expensive dead ends.\nE. Costly mistakes are often hidden from view and made multiple times in different laboratories.\nF. And in an effort to screen the many compounds created each day, some companies have committed to examine the molecules without making claims over intellectual property.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the third statement of the passage?",
+    "options": ["B", "C", "D", "E", "A"],
+    "correct": 4,
+    "explanation": "Answer key: (65)-2. The correct sequence is D-E-A-B-C-F. The third statement is A."
+  },
+  {
+    "paragraph": "A. Amidst this violence and chaos, however, few fail to notice the uprising peaceful movement of Syrian War literature.\nB. When that did not happen, Syria fell into a violent bloodbath between government and rebels.\nC. In only two short years, the Syrian War has conjured some of the most complicated civil and worldwide conflict of the twenty-first century.\nD. It is a unifying force for Syria as it combines elements of peaceful protest and new emotional vocabulary with intent to spread beyond Syria's borders - not only to end the war, but let others know of its urgency.\nE. Since then, the United Nations estimates that over 100,000 have been killed, nearly 2 million refugees have fled the country, and thousands are stuck in the chaos.\nF. The rising conflict between the B'aath government and Syrian rebels caused rebels to crave 'reforms ... allowing political parties, equal rights for Kurds, and broad political freedoms, such as freedom of the press, speech and assembly'.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the fourth statement of the passage?",
+    "options": ["C", "A", "E", "B", "D"],
+    "correct": 2,
+    "explanation": "Answer key: (66)-3. The sequence is C-F-B-E-A-D. The fourth statement is E."
+  },
+  {
+    "paragraph": "A. Amidst this violence and chaos, however, few fail to notice the uprising peaceful movement of Syrian War literature.\nB. When that did not happen, Syria fell into a violent bloodbath between government and rebels.\nC. In only two short years, the Syrian War has conjured some of the most complicated civil and worldwide conflict of the twenty-first century.\nD. It is a unifying force for Syria as it combines elements of peaceful protest and new emotional vocabulary with intent to spread beyond Syria's borders - not only to end the war, but let others know of its urgency.\nE. Since then, the United Nations estimates that over 100,000 have been killed, nearly 2 million refugees have fled the country, and thousands are stuck in the chaos.\nF. The rising conflict between the B'aath government and Syrian rebels caused rebels to crave 'reforms ... allowing political parties, equal rights for Kurds, and broad political freedoms, such as freedom of the press, speech and assembly'.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the sixth statement of the passage?",
+    "options": ["D", "C", "A", "B", "F"],
+    "correct": 0,
+    "explanation": "Answer key: (67)-1. The sequence is C-F-B-E-A-D. The sixth statement is D."
+  },
+  {
+    "paragraph": "A. Amidst this violence and chaos, however, few fail to notice the uprising peaceful movement of Syrian War literature.\nB. When that did not happen, Syria fell into a violent bloodbath between government and rebels.\nC. In only two short years, the Syrian War has conjured some of the most complicated civil and worldwide conflict of the twenty-first century.\nD. It is a unifying force for Syria as it combines elements of peaceful protest and new emotional vocabulary with intent to spread beyond Syria's borders - not only to end the war, but let others know of its urgency.\nE. Since then, the United Nations estimates that over 100,000 have been killed, nearly 2 million refugees have fled the country, and thousands are stuck in the chaos.\nF. The rising conflict between the B'aath government and Syrian rebels caused rebels to crave 'reforms ... allowing political parties, equal rights for Kurds, and broad political freedoms, such as freedom of the press, speech and assembly'.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the second statement of the passage?",
+    "options": ["B", "E", "C", "A", "F"],
+    "correct": 4,
+    "explanation": "Answer key: (68)-5. The sequence is C-F-B-E-A-D. The second statement is F."
+  },
+  {
+    "paragraph": "A. Amidst this violence and chaos, however, few fail to notice the uprising peaceful movement of Syrian War literature.\nB. When that did not happen, Syria fell into a violent bloodbath between government and rebels.\nC. In only two short years, the Syrian War has conjured some of the most complicated civil and worldwide conflict of the twenty-first century.\nD. It is a unifying force for Syria as it combines elements of peaceful protest and new emotional vocabulary with intent to spread beyond Syria's borders - not only to end the war, but let others know of its urgency.\nE. Since then, the United Nations estimates that over 100,000 have been killed, nearly 2 million refugees have fled the country, and thousands are stuck in the chaos.\nF. The rising conflict between the B'aath government and Syrian rebels caused rebels to crave 'reforms ... allowing political parties, equal rights for Kurds, and broad political freedoms, such as freedom of the press, speech and assembly'.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the third statement of the passage?",
+    "options": ["B", "E", "D", "C", "A"],
+    "correct": 0,
+    "explanation": "Answer key: (69)-1. The sequence is C-F-B-E-A-D. The third statement is B."
+  },
+  {
+    "paragraph": "A. Amidst this violence and chaos, however, few fail to notice the uprising peaceful movement of Syrian War literature.\nB. When that did not happen, Syria fell into a violent bloodbath between government and rebels.\nC. In only two short years, the Syrian War has conjured some of the most complicated civil and worldwide conflict of the twenty-first century.\nD. It is a unifying force for Syria as it combines elements of peaceful protest and new emotional vocabulary with intent to spread beyond Syria's borders - not only to end the war, but let others know of its urgency.\nE. Since then, the United Nations estimates that over 100,000 have been killed, nearly 2 million refugees have fled the country, and thousands are stuck in the chaos.\nF. The rising conflict between the B'aath government and Syrian rebels caused rebels to crave 'reforms ... allowing political parties, equal rights for Kurds, and broad political freedoms, such as freedom of the press, speech and assembly'.",
+    "question": "Rearrange the sentences in proper sequence and answer the questions that follow. Which is the fifth statement of the passage?",
+    "options": ["D", "A", "E", "B", "F"],
+    "correct": 1,
+    "explanation": "Answer key: (70)-2. The sequence is C-F-B-E-A-D. The fifth statement is A."
+  },
+  {
+    "paragraph": "A. It clashes with the painting of a watermill opposite me, mostly browns and greens.\nB. The waiting room is pink and violet, I suppose to soothe the patients. Dr. Kendrick is a geneticist, and not incidentally, a philosopher; the latter, I think, must be of some use in coping with the harsh practical realities of the former.\nC. The furniture is pseudocolonial, but there's a pretty nice rug, some kind of soft Persian carpet, and I feel kind of sorry for it, stuck here in this ghastly room.\nD. Today there is no one here but me. I'm ten minutes early. The wallpaper is broad stripes the exact color of Pepto-Bismol.\nE. I rush in and announce myself to the receptionist, then sit in one of the deep lavender upholstered chairs and look around.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the first sentence?",
+    "options": ["A", "B", "C", "D", "E"],
+    "correct": 4,
+    "explanation": "Answer key: (71)-5. The sequence is E-B-D-A-C. The first sentence is E."
+  },
+  {
+    "paragraph": "A. It clashes with the painting of a watermill opposite me, mostly browns and greens.\nB. The waiting room is pink and violet, I suppose to soothe the patients. Dr. Kendrick is a geneticist, and not incidentally, a philosopher; the latter, I think, must be of some use in coping with the harsh practical realities of the former.\nC. The furniture is pseudocolonial, but there's a pretty nice rug, some kind of soft Persian carpet, and I feel kind of sorry for it, stuck here in this ghastly room.\nD. Today there is no one here but me. I'm ten minutes early. The wallpaper is broad stripes the exact color of Pepto-Bismol.\nE. I rush in and announce myself to the receptionist, then sit in one of the deep lavender upholstered chairs and look around.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the third sentence?",
+    "options": ["E", "B", "A", "D", "C"],
+    "correct": 3,
+    "explanation": "Answer key: (72)-4. The sequence is E-B-D-A-C. The third sentence is D."
+  },
+  {
+    "paragraph": "A. It clashes with the painting of a watermill opposite me, mostly browns and greens.\nB. The waiting room is pink and violet, I suppose to soothe the patients. Dr. Kendrick is a geneticist, and not incidentally, a philosopher; the latter, I think, must be of some use in coping with the harsh practical realities of the former.\nC. The furniture is pseudocolonial, but there's a pretty nice rug, some kind of soft Persian carpet, and I feel kind of sorry for it, stuck here in this ghastly room.\nD. Today there is no one here but me. I'm ten minutes early. The wallpaper is broad stripes the exact color of Pepto-Bismol.\nE. I rush in and announce myself to the receptionist, then sit in one of the deep lavender upholstered chairs and look around.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the second sentence?",
+    "options": ["C", "B", "D", "A", "E"],
+    "correct": 1,
+    "explanation": "Answer key: (73)-2. The sequence is E-B-D-A-C. The second sentence is B."
+  },
+  {
+    "paragraph": "A. It clashes with the painting of a watermill opposite me, mostly browns and greens.\nB. The waiting room is pink and violet, I suppose to soothe the patients. Dr. Kendrick is a geneticist, and not incidentally, a philosopher; the latter, I think, must be of some use in coping with the harsh practical realities of the former.\nC. The furniture is pseudocolonial, but there's a pretty nice rug, some kind of soft Persian carpet, and I feel kind of sorry for it, stuck here in this ghastly room.\nD. Today there is no one here but me. I'm ten minutes early. The wallpaper is broad stripes the exact color of Pepto-Bismol.\nE. I rush in and announce myself to the receptionist, then sit in one of the deep lavender upholstered chairs and look around.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the fourth sentence?",
+    "options": ["A", "C", "E", "D", "B"],
+    "correct": 0,
+    "explanation": "Answer key: (74)-1. The sequence is E-B-D-A-C. The fourth sentence is A."
+  },
+  {
+    "paragraph": "A. It clashes with the painting of a watermill opposite me, mostly browns and greens.\nB. The waiting room is pink and violet, I suppose to soothe the patients. Dr. Kendrick is a geneticist, and not incidentally, a philosopher; the latter, I think, must be of some use in coping with the harsh practical realities of the former.\nC. The furniture is pseudocolonial, but there's a pretty nice rug, some kind of soft Persian carpet, and I feel kind of sorry for it, stuck here in this ghastly room.\nD. Today there is no one here but me. I'm ten minutes early. The wallpaper is broad stripes the exact color of Pepto-Bismol.\nE. I rush in and announce myself to the receptionist, then sit in one of the deep lavender upholstered chairs and look around.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the fifth sentence?",
+    "options": ["E", "B", "D", "A", "C"],
+    "correct": 4,
+    "explanation": "Answer key: (75)-5. The sequence is E-B-D-A-C. The fifth sentence is C."
+  },
+  {
+    "paragraph": "A. It seemed to him that he had more money than was decent.\nB. In those days the cattlemen were the anointed.\nC. They might have ridden in golden chariots had their tastes so inclined.\nD. They were the grandees of the grass, kings of the kine, lords of the lea, barons of beef and bone.\nE. The cattleman was caught in a stampede of dollars.\nF. When he had bought a watch with precious stones and a California saddle with silver nails and ordered everybody up to the bar for whisky- what else was there for him to spend money for?",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the first sentence?",
+    "options": ["A", "B", "C", "D", "E"],
+    "correct": 1,
+    "explanation": "Answer key: (76)-2. The sequence is B-E-A-F-D-C. The first sentence is B."
+  },
+  {
+    "paragraph": "A. It seemed to him that he had more money than was decent.\nB. In those days the cattlemen were the anointed.\nC. They might have ridden in golden chariots had their tastes so inclined.\nD. They were the grandees of the grass, kings of the kine, lords of the lea, barons of beef and bone.\nE. The cattleman was caught in a stampede of dollars.\nF. When he had bought a watch with precious stones and a California saddle with silver nails and ordered everybody up to the bar for whisky- what else was there for him to spend money for?",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the last sentence?",
+    "options": ["B", "D", "F", "E", "C"],
+    "correct": 2,
+    "explanation": "Answer key: (77)-3. The sequence is B-E-A-F-D-C. The last sentence is C."
+  },
+  {
+    "paragraph": "A. It seemed to him that he had more money than was decent.\nB. In those days the cattlemen were the anointed.\nC. They might have ridden in golden chariots had their tastes so inclined.\nD. They were the grandees of the grass, kings of the kine, lords of the lea, barons of beef and bone.\nE. The cattleman was caught in a stampede of dollars.\nF. When he had bought a watch with precious stones and a California saddle with silver nails and ordered everybody up to the bar for whisky- what else was there for him to spend money for?",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the third sentence?",
+    "options": ["A", "B", "C", "F", "E"],
+    "correct": 0,
+    "explanation": "Answer key: (78)-3. The sequence is B-E-A-F-D-C. The third sentence is A."
+  },
+  {
+    "paragraph": "A. It seemed to him that he had more money than was decent.\nB. In those days the cattlemen were the anointed.\nC. They might have ridden in golden chariots had their tastes so inclined.\nD. They were the grandees of the grass, kings of the kine, lords of the lea, barons of beef and bone.\nE. The cattleman was caught in a stampede of dollars.\nF. When he had bought a watch with precious stones and a California saddle with silver nails and ordered everybody up to the bar for whisky- what else was there for him to spend money for?",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the second sentence?",
+    "options": ["F", "E", "D", "B", "A"],
+    "correct": 1,
+    "explanation": "Answer key: (79)-3. The sequence is B-E-A-F-D-C. The second sentence is E."
+  },
+  {
+    "paragraph": "A. It seemed to him that he had more money than was decent.\nB. In those days the cattlemen were the anointed.\nC. They might have ridden in golden chariots had their tastes so inclined.\nD. They were the grandees of the grass, kings of the kine, lords of the lea, barons of beef and bone.\nE. The cattleman was caught in a stampede of dollars.\nF. When he had bought a watch with precious stones and a California saddle with silver nails and ordered everybody up to the bar for whisky- what else was there for him to spend money for?",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions below. Which is the fifth sentence?",
+    "options": ["A", "F", "B", "D", "E"],
+    "correct": 3,
+    "explanation": "Answer key: (80)-1. The sequence is B-E-A-F-D-C. The fifth sentence is D."
+  },
+  {
+    "paragraph": "A. India possesses an arsenal of nuclear weapons and maintains short-and intermediate-range ballistic missiles and nuclear-capable aircraft in combat-ready mode.\nB. India has not made any official statements about the size of its nuclear arsenal, especially about the ballistic missiles and estimates suggest that it has between 40 and 95 nuclear weapons.\nC. Although it lacks an operational ballistic missile submarine required to launch these, India has ambitions of possessing a nuclear triad in the near future.\nD. Production of the required weapons-grade plutonium is believed to be taking place at the Bhabha Atomic Research Centre, which is home to the CIRUS reactor acquired from Canada, to the indigenous Dhruva reactor, and to a plutonium separation facility.\nE. This is consistent with the estimates that it has produced enough weapons-grade plutonium for up to 100 nuclear weapons.\nF. The centre has more than 6000 scientists working on various capability building models.",
+    "question": "Rearrange the sentences given below to form a paragraph and answer the questions that follow. Which is the first sentence?",
+    "options": ["A", "E", "B", "C", "D"],
+    "correct": 0,
+    "explanation": "Answer key: (81)-1. The sequence is A-C-B-D-E-F. The first sentence is A."
+  }
+]

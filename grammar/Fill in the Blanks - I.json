@@ -1,0 +1,212 @@
+[
+  {
+    "paragraph": "",
+    "question": "He was accustomed ___ the pain.",
+    "options": ["by", "in", "the", "of", "to"],
+    "correct": 4,
+    "explanation": "The correct preposition that follows the adjective 'accustomed' is 'to'. The phrase is 'accustomed to something'."
+  },
+  {
+    "paragraph": "",
+    "question": "She was annoyed ___ the fact that she had been ignored.",
+    "options": ["in", "of", "by", "to", "for"],
+    "correct": 2,
+    "explanation": "The correct preposition to use with 'annoyed' when referring to a cause or reason is 'by' (or 'at'). 'Annoyed by the fact' is the standard phrasing."
+  },
+  {
+    "paragraph": "",
+    "question": "He wished to ___ his losses.",
+    "options": ["militate", "annihilate", "formulate", "mitigate", "deprecate"],
+    "correct": 3,
+    "explanation": "'Mitigate' means to make something less severe or painful. 'Mitigate his losses' means to lessen the impact of his losses."
+  },
+  {
+    "paragraph": "",
+    "question": "He was very ___ in getting his work done.",
+    "options": ["persistent", "sure", "certain", "unsure", "None of these"],
+    "correct": 0,
+    "explanation": "The adjective 'persistent' is followed by the preposition 'in' when describing someone who continues firmly in a course of action."
+  },
+  {
+    "paragraph": "",
+    "question": "I am sick ___ my eating habits.",
+    "options": ["due", "based", "as", "with", "because"],
+    "correct": 3,
+    "explanation": "While the exact idiom is 'sick of', 'sick with' is the only grammatically viable choice among the given options to express being weary or disgusted by something."
+  },
+  {
+    "paragraph": "",
+    "question": "He was ___ out of college.",
+    "options": ["new", "fresh", "brand-new", "amateur", "novice"],
+    "correct": 1,
+    "explanation": "The idiomatic expression 'fresh out of college' is used to describe someone who has recently graduated and is new to the workforce."
+  },
+  {
+    "paragraph": "",
+    "question": "They took the forest trail ___ the wilderness.",
+    "options": ["across", "through", "from", "of", "at"],
+    "correct": 1,
+    "explanation": "'Through' indicates movement in one side and out the other side of an area. A trail goes 'through' a wilderness."
+  },
+  {
+    "paragraph": "",
+    "question": "The prime minister bore a ___ to his father.",
+    "options": ["likeness", "identical", "similar", "resemblance", "sameness"],
+    "correct": 3,
+    "explanation": "The correct collocation is 'bear a resemblance to'. The other options like 'identical' or 'similar' are adjectives, not nouns, and do not fit grammatically."
+  },
+  {
+    "paragraph": "",
+    "question": "I am terrible ___ building things.",
+    "options": ["in", "of", "on", "by", "at"],
+    "correct": 4,
+    "explanation": "When describing one's ability or lack of ability, the preposition 'at' is used after adjectives like 'good', 'bad', 'terrible', or 'excellent'."
+  },
+  {
+    "paragraph": "",
+    "question": "China and Russia are ___ to send a contingent of 300 delegates each for the 8th BRICS Summit which is scheduled to be held in Goa between October 15 and 16.",
+    "options": ["urge", "wanted", "expected", "compelled", "entitled"],
+    "correct": 2,
+    "explanation": "The phrase 'are expected to' is a standard passive construction used in news reporting to indicate that an event or action is anticipated to happen."
+  },
+  {
+    "paragraph": "",
+    "question": "He ___ with the rules.",
+    "options": ["constructed", "compiled", "complained", "complied", "consisted"],
+    "correct": 3,
+    "explanation": "'Complied' is the past tense of 'comply', which means to act in accordance with a wish or command. The phrase is 'comply with'."
+  },
+  {
+    "paragraph": "",
+    "question": "Telangana's free registration of plain paper land sale initiative to digitally clean up its land records not only benefits its ______ farmers but makes land governance transparent.",
+    "options": ["dispossessed", "veiled", "disturbed", "brazen", "derided"],
+    "correct": 0,
+    "explanation": "Answer key: (12)-1. Dispossessed means deprived of land."
+  },
+  {
+    "paragraph": "",
+    "question": "I will ______ the design used by Picasso for my project.",
+    "options": ["replicate", "implicate", "annihilate", "excruciate", "exclaim"],
+    "correct": 0,
+    "explanation": "Answer key: (13)-1. Replicate means to make an exact copy."
+  },
+  {
+    "paragraph": "",
+    "question": "Monsieur Freud was a ______ star.",
+    "options": ["soaring", "lifting", "rising", "flying", "exciting"],
+    "correct": 2,
+    "explanation": "Answer key: (14)-3. 'Rising star' is the correct idiom."
+  },
+  {
+    "paragraph": "",
+    "question": "Though Jahnabee was set to marry a guy of her parent's choice after a year, plans were still ______ for the wedding.",
+    "options": ["stalled", "affluent", "afoot", "halted", "make"],
+    "correct": 2,
+    "explanation": "Answer key: (15)-3. 'Afoot' means in preparation."
+  },
+  {
+    "paragraph": "",
+    "question": "A day after the Olympic Games came to an end in Rio de Janerio the government ______ the Rajiv Gandhi Khel Ratna Award 2016 on Olympic medallists P.V. Sindhu and Sakshi Malik; ace gymnast Dipa Karmakar, who lost a medal by a whisker, and shooter Jitu Rai.",
+    "options": ["announced", "bestow", "gave", "named", "conferred"],
+    "correct": 4,
+    "explanation": "Answer key: (16)-5. 'Conferred' is used for awarding honors."
+  },
+  {
+    "paragraph": "",
+    "question": "In most of the US, and the West in general, the questions and the debate about limited government have ______ organically from the political right, where the theory has always been that in order to advance individual liberty and enterprise, one must restrain the role of government to a minimum.",
+    "options": ["penned", "begin", "vain", "derive", "stemmed"],
+    "correct": 4,
+    "explanation": "Answer key: (17)-5. 'Stemmed' means originated from."
+  },
+  {
+    "paragraph": "",
+    "question": "It is ______ over the world that centralisation of government power stifles civic culture and progressive consensus on public affairs.",
+    "options": ["ambiguity", "undisputed", "contest", "alms", "unending"],
+    "correct": 1,
+    "explanation": "Answer key: (18)-2. 'Undisputed' means not challenged."
+  },
+  {
+    "paragraph": "",
+    "question": "After a few swimming lessons, she was less ______ about swimming.",
+    "options": ["intend", "nerves", "apprehensive", "apprehend", "appreciate"],
+    "correct": 2,
+    "explanation": "Answer key: (19)-3. 'Apprehensive' means anxious or fearful."
+  },
+  {
+    "paragraph": "",
+    "question": "He ______ the relevant data.",
+    "options": ["constructed", "compiled", "complied", "complained", "consisted"],
+    "correct": 1,
+    "explanation": "Answer key: (20)-2. 'Compiled' means collected."
+  },
+  {
+    "paragraph": "",
+    "question": "All of the worries can be ______ with proactive transparency, a cause one presumes is dear to the chief minister, a former RTI activist.",
+    "options": ["diminish", "allayed", "increased", "fumbled", "stop"],
+    "correct": 1,
+    "explanation": "Answer key: (21)-2. 'Allayed' means relieved or diminished."
+  },
+  {
+    "paragraph": "",
+    "question": "Expansion of rural electrification at a steady rate has been ______ as one of the biggest achievements of the current government.",
+    "options": ["warned", "hailed", "nailed", "ignored", "acclaim"],
+    "correct": 1,
+    "explanation": "Answer key: (22)-2. 'Hailed' means praised."
+  },
+  {
+    "paragraph": "",
+    "question": "He said in a ______ whisper, 'I want to go home'.",
+    "options": ["stage", "theatre", "play", "dais", "movie"],
+    "correct": 0,
+    "explanation": "Answer key: (23)-1. 'Stage whisper' is the idiom."
+  },
+  {
+    "paragraph": "",
+    "question": "Sakshi and Sindhu together spared India the ______ of returning empty-handed from the Olympics despite having sent its largest contingent ever, 117 athletes to the Games.",
+    "options": ["contour", "ignominy", "honour", "pride", "banter"],
+    "correct": 1,
+    "explanation": "Answer key: (24)-2. 'Ignominy' means public shame."
+  },
+  {
+    "paragraph": "",
+    "question": "After a long wait that included some agonising 4th place finishes and ______ surrenders, India's medals tally will no longer read '0'. And the credit goes to Sakshi Malik.",
+    "options": ["easily", "abject", "abduct", "simply", "weaken"],
+    "correct": 1,
+    "explanation": "Answer key: (25)-2. 'Abject surrender' is a common phrase."
+  },
+  {
+    "paragraph": "",
+    "question": "I am very excited about ______ final match, which will be played at Wankhede Stadium.",
+    "options": ["a", "the", "an", "of", "on"],
+    "correct": 1,
+    "explanation": "Answer key: (26)-2. Definite article 'the' is used."
+  },
+  {
+    "paragraph": "",
+    "question": "The habitats of leopards especially in Guwahati, are no longer their own, but have been ______ by humans.",
+    "options": ["rely", "usurped", "leave", "uncouth", "undermine"],
+    "correct": 1,
+    "explanation": "Answer key: (27)-2. 'Usurped' means taken over illegally/by force."
+  },
+  {
+    "paragraph": "",
+    "question": "People who believe they can ______ with government services don't realize how much they need them.",
+    "options": ["last", "deal", "gel", "dispense", "bear"],
+    "correct": 3,
+    "explanation": "Answer key: (28)-4. 'Dispense with' means to manage without."
+  },
+  {
+    "paragraph": "",
+    "question": "The whole problem of migrants from western asia wanting to enter Europe, is ______ into a crisis very rapidly.",
+    "options": ["wavering", "turn", "snowballing", "tolerating", "resulting"],
+    "correct": 2,
+    "explanation": "Answer key: (29)-3. 'Snowballing' means increasing rapidly."
+  },
+  {
+    "paragraph": "",
+    "question": "Jim apologized because he didn't realize his comment was ______ and hurtful to Rachel.",
+    "options": ["acidulous", "strictly", "sarcasm", "cruelly", "roughed up"],
+    "correct": 0,
+    "explanation": "Answer key: (30)-1. 'Acidulous' means sharp or sour in manner."
+  }
+]
