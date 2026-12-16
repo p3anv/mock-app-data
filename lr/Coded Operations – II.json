@@ -1,0 +1,142 @@
+[
+  {
+    "paragraph": "Digits: 3 9 6 4 2 5 1 8 7\nCodes: @ G $ % D & H ! Y\nConditions:\n1. First digit even, last odd -> interchange first and last codes.\n2. Both first and last odd -> both coded as last digit's code.\n3. Both first and last even -> both coded as first digit's code.",
+    "question": "6 8 5 3 7 4",
+    "options": ["$!&@Y%", "$!&@Y$", "%!&@Y%", "$!&GY$", "None of these"],
+    "correct": 1,
+    "explanation": "First (6) and last (4) are both even -> both coded as code for 6 ($).\nRest: 8=!, 5=&, 3=@, 7=Y -> $!&@Y$."
+  },
+  {
+    "paragraph": "Digits: 3 9 6 4 2 5 1 8 7\nCodes: @ G $ % D & H ! Y\nConditions:\n1. First digit even, last odd -> interchange first and last codes.\n2. Both first and last odd -> both coded as last digit's code.\n3. Both first and last even -> both coded as first digit's code.",
+    "question": "7 5 2 6 4 1",
+    "options": ["Y&D$%H", "H&D$%Y", "Y&D$%Y", "H&D$%H", "None of these"],
+    "correct": 3,
+    "explanation": "First (7) and last (1) are both odd -> both coded as code for 1 (H).\nRest: 5=&, 2=D, 6=$, 4=% -> H&D$%H."
+  },
+  {
+    "paragraph": "Digits: 3 9 6 4 2 5 1 8 7\nCodes: @ G $ % D & H ! Y\nConditions:\n1. First digit even, last odd -> interchange first and last codes.\n2. Both first and last odd -> both coded as last digit's code.\n3. Both first and last even -> both coded as first digit's code.",
+    "question": "8 1 4 5 7 9",
+    "options": ["GH%&Y!", "!H%&YG", "!H%&Y!", "GH%@Y!", "None of these"],
+    "correct": 0,
+    "explanation": "First (8) even, last (9) odd -> interchange first and last codes (G at start, ! at end).\nRest: 1=H, 4=%, 5=&, 7=Y -> GH%&Y!."
+  },
+  {
+    "paragraph": "Digits: 3 9 6 4 2 5 1 8 7\nCodes: @ G $ % D & H ! Y\nConditions:\n1. First digit even, last odd -> interchange first and last codes.\n2. Both first and last odd -> both coded as last digit's code.\n3. Both first and last even -> both coded as first digit's code.",
+    "question": "2 5 6 3 1 8",
+    "options": ["!&$@H!", "D&$@H!", "D&G@HD", "D&$@HD", "None of these"],
+    "correct": 3,
+    "explanation": "First (2) and last (8) are both even -> both coded as code for 2 (D).\nRest: 5=&, 6=$, 3=@, 1=H -> D&$@HD."
+  },
+  {
+    "paragraph": "Rules:\na. If a vowel and symbol occur together, they are interchanged.\nb. Two consecutive letters of alphabet together -> first two digits replaced by 10.\nc. Series has exactly two symbols -> their codes are interchanged.\nd. Starts and ends with a consonant -> last 3 numbers reversed.",
+    "question": "P$ODAJ",
+    "options": ["101639", "101396", "108396", "106693", "101693"],
+    "correct": 1,
+    "explanation": "Vowel O and $ interchanged -> P$ODAJ = 481693.\nConsecutive P & O -> 10; starts/ends consonant -> reverse last 3 -> 101396."
+  },
+  {
+    "paragraph": "Rules:\na. If a vowel and symbol occur together, they are interchanged.\nb. Two consecutive letters of alphabet together -> first two digits replaced by 10.\nc. Series has exactly two symbols -> their codes are interchanged.\nd. Starts and ends with a consonant -> last 3 numbers reversed.",
+    "question": "DAM~$P",
+    "options": ["692874", "692784", "692478", "892746", "892476"],
+    "correct": 2,
+    "explanation": "Two symbols ~ and $ -> interchanged -> 692874.\nStarts/ends with consonant -> reverse last 3 -> 692478."
+  },
+  {
+    "paragraph": "Rules:\na. If a vowel and symbol occur together, they are interchanged.\nb. Two consecutive letters of alphabet together -> first two digits replaced by 10.\nc. Series has exactly two symbols -> their codes are interchanged.\nd. Starts and ends with a consonant -> last 3 numbers reversed.",
+    "question": "JD0#~M",
+    "options": ["361752", "367251", "361257", "367152", "362157"],
+    "correct": 1,
+    "explanation": "Vowel O and # interchanged -> code 365172.\nTwo symbols #, ~ interchanged -> 367152; ends with consonant -> reverse last 3 -> 367251."
+  },
+  {
+    "paragraph": "Rules:\na. If a vowel and symbol occur together, they are interchanged.\nb. Two consecutive letters of alphabet together -> first two digits replaced by 10.\nc. Series has exactly two symbols -> their codes are interchanged.\nd. Starts and ends with a consonant -> last 3 numbers reversed.",
+    "question": "P#DEMS",
+    "options": ["486025", "106028", "451028", "481025", "106025"],
+    "correct": 4,
+    "explanation": "Two symbols #, $ interchanged -> 486025.\nConsecutive D, E -> replace first two digits by 10 -> 106025."
+  },
+  {
+    "paragraph": "Digits: 0=!, 1=#, 2=*, 3=/, 4=@, 5=?, 6=&, 7=<, 8=%, 9=>\nRules:\ni. Divisible by 12 -> replace 3rd & 5th from left by @.\nii. Perfect square -> interchange 2nd & 6th from left.\niii. Sum of digits > 36 -> reverse entire code.\niv. Units, hundreds, ten-thousands odd -> tens & thousands coded as >.\nv. Exactly two conditions satisfied -> code as per table.",
+    "question": "668755",
+    "options": ["&&%<??", "&&@<?", "??<%&&", "&?@&@&", "None of the above"],
+    "correct": 2,
+    "explanation": "Sum = 37 > 36 (condition iii) -> reverse code.\n668755 = &&%<?? -> reversed = ??<%&&."
+  },
+  {
+    "paragraph": "Digits: 0=!, 1=#, 2=*, 3=/, 4=@, 5=?, 6=&, 7=<, 8=%, 9=>\nRules:\ni. Divisible by 12 -> replace 3rd & 5th from left by @.\nii. Perfect square -> interchange 2nd & 6th from left.\niii. Sum of digits > 36 -> reverse entire code.\niv. Units, hundreds, ten-thousands odd -> tens & thousands coded as >.\nv. Exactly two conditions satisfied -> code as per table.",
+    "question": "278963",
+    "options": ["*<%/&", "*@>/", "*%<&<", "*<??>", "*<>>/>"],
+    "correct": 4,
+    "explanation": "Condition iv: 3, 9, 7 are odd -> tens(6) & thousands(8) coded as >.\nOriginal *<%>&/ becomes *<>>/>."
+  },
+  {
+    "paragraph": "Digits: 0=!, 1=#, 2=*, 3=/, 4=@, 5=?, 6=&, 7=<, 8=%, 9=>\nRules:\ni. Divisible by 12 -> replace 3rd & 5th from left by @.\nii. Perfect square -> interchange 2nd & 6th from left.\niii. Sum of digits > 36 -> reverse entire code.\niv. Units, hundreds, ten-thousands odd -> tens & thousands coded as >.\nv. Exactly two conditions satisfied -> code as per table.",
+    "question": "101759",
+    "options": ["#!@<@>", "#!#<?>", "#!<??", "<#>", "None of the above"],
+    "correct": 3,
+    "explanation": "Satisfies no special condition -> direct table code.\n1(#) 0(!) 1(#) 7(<) 5(?) 9(>) = #!#<?>."
+  },
+  {
+    "paragraph": "Digits: 0=!, 1=#, 2=*, 3=/, 4=@, 5=?, 6=&, 7=<, 8=%, 9=>\nRules:\ni. Divisible by 12 -> replace 3rd & 5th from left by @.\nii. Perfect square -> interchange 2nd & 6th from left.\niii. Sum of digits > 36 -> reverse entire code.\niv. Units, hundreds, ten-thousands odd -> tens & thousands coded as >.\nv. Exactly two conditions satisfied -> code as per table.",
+    "question": "999720",
+    "options": [">><>", ">>@<@!", ">>@<@!", ">><<", "#>@>!"],
+    "correct": 2,
+    "explanation": "Divisible by 12 (condition i) -> replace 3rd & 5th by @.\nOriginal >>><*! becomes >>@<@!."
+  },
+  {
+    "paragraph": "Digits: 0=!, 1=#, 2=*, 3=/, 4=@, 5=?, 6=&, 7=<, 8=%, 9=>\nRules:\ni. Divisible by 12 -> replace 3rd & 5th from left by @.\nii. Perfect square -> interchange 2nd & 6th from left.\niii. Sum of digits > 36 -> reverse entire code.\niv. Units, hundreds, ten-thousands odd -> tens & thousands coded as >.\nv. Exactly two conditions satisfied -> code as per table.",
+    "question": "102400",
+    "options": ["#!@@@", "#!*@@!", "#!*@!!", "#!@!", "None of the above"],
+    "correct": 2,
+    "explanation": "Perfect square (320²) -> interchange 2nd and 6th digits (both 0), code unchanged: #!*@!!."
+  },
+  {
+    "paragraph": "Digits: 0=!, 1=#, 2=*, 3=/, 4=@, 5=?, 6=&, 7=<, 8=%, 9=>\nRules:\ni. Divisible by 12 -> replace 3rd & 5th from left by @.\nii. Perfect square -> interchange 2nd & 6th from left.\niii. Sum of digits > 36 -> reverse entire code.\niv. Units, hundreds, ten-thousands odd -> tens & thousands coded as >.\nv. Exactly two conditions satisfied -> code as per table.",
+    "question": "844896",
+    "options": ["%@@%@&", "&>@@%", "%&@%>@", "%@@%>&", "None of the above"],
+    "correct": 3,
+    "explanation": "Divisible by 12 and sum 39 > 36 (exactly two conditions) -> code as per table: %@@%>&."
+  },
+  {
+    "paragraph": "Column I:\nMONEY - SZHAK\nRENTAL - JKQXPS\nMONSTER - PAHSKUJ\nROASTED - JKG PXUH\nLINEMAN - SAKQFXS",
+    "question": "What is the code for DONER?",
+    "options": ["GHSKP", "GHSKJ", "GHAKP", "GSHKP", "Cannot be determined"],
+    "correct": 0,
+    "explanation": "D=G, O=H, N=S, E=K, R=P -> GHSKP."
+  },
+  {
+    "paragraph": "Column I:\nMONEY - SZHAK\nRENTAL - JKQXPS\nMONSTER - PAHSKUJ\nROASTED - JKG PXUH\nLINEMAN - SAKQFXS",
+    "question": "What is the code for MILES?",
+    "options": ["AFLKU", "AFQKU", "AIQKU", "AFLQK", "Cannot be determined"],
+    "correct": 1,
+    "explanation": "M=A, I=F, L=Q, E=K, S=U -> AFQKU."
+  },
+  {
+    "paragraph": "Column I:\nMONEY - SZHAK\nRENTAL - JKQXPS\nMONSTER - PAHSKUJ\nROASTED - JKG PXUH\nLINEMAN - SAKQFXS",
+    "question": "What is the code for the word DAISY?",
+    "options": ["GXFNZ", "GMFUZ", "GMFNZ", "GXF UZ", "Cannot be determined"],
+    "correct": 3,
+    "explanation": "D=G, A=X, I=F, S=U, Y=Z -> GXFUZ."
+  },
+  {
+    "paragraph": "Column I:\nMONEY - SZHAK\nRENTAL - JKQXPS\nMONSTER - PAHSKUJ\nROASTED - JKG PXUH\nLINEMAN - SAKQFXS",
+    "question": "Which of the following can be the code for SLIM AND TRIM?",
+    "options": ["UQFA XSG JPFA", "UQFM XND PHFA", "UQFA XSG PJFA", "More than one of the above", "Cannot be determined"],
+    "correct": 0,
+    "explanation": "SLIM=UQFA, AND=XSG, TRIM=JPFA -> UQFA XSG JPFA."
+  },
+  {
+    "paragraph": "Column I:\nMONEY - SZHAK\nRENTAL - JKQXPS\nMONSTER - PAHSKUJ\nROASTED - JKG PXUH\nLINEMAN - SAKQFXS",
+    "question": "Which word cannot be coded as QKAHSU, if the order of letters is ignored?",
+    "options": ["SLEONM", "LEOSNM", "LEMONS", "MELONS", "LAEMON"],
+    "correct": 4,
+    "explanation": "QKAHSU maps to L, E, M, O, N, S.\nLAEMON contains letter A (code X), which is not in QKAHSU."
+  },
+  {
+    "paragraph": "Column I:\nMONEY - SZHAK\nRENTAL - JKQXPS\nMONSTER - PAHSKUJ\nROASTED - JKG PXUH\nLINEMAN - SAKQFXS",
+    "question": "How many consonants have been coded as consonants?",
+    "options": ["3", "4", "5", "6", "7"],
+    "correct": 3,
+    "explanation": "6 consonants (O, N, R, T, D, L) are coded as consonants (H, S, P, J, G, Q)."
+  }
+]
