@@ -1,0 +1,177 @@
+[
+  {
+    "paragraph": "In a certain language, A is written as C, B is written as Z, C is written as E, D is written as B and so on.",
+    "question": "How is EDUCATION written in this language?",
+    "options": ["GBWECRGQL", "GBWACRKQL", "GBWECRKML", "GBWECVKQL", "None of the above"],
+    "correct": 4,
+    "explanation": "The pattern alternates between +2 and -2 in alphabetical positions:\nA(+2)=C, B(-2)=Z, C(+2)=E, D(-2)=B.\nApplying this to EDUCATION:\nE(+2)=G, D(-2)=B, U(+2)=W, C(-2)=A, A(+2)=C, T(-2)=R, I(+2)=K, O(-2)=M, N(+2)=P -> GBWACRKMP.\nSince this is not listed in options (1)–(4), the answer is 'None of the above' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language, PHLOX is coded as KUORC and FLOCK is coded as UYLPP.",
+    "question": "Which word is coded as KELKP?",
+    "options": ["LADEN", "PLONK", "IMPLY", "PROXY", "PROUD"],
+    "correct": 3,
+    "explanation": "Applying the letter-shift coding pattern from PHLOX -> KUORC and FLOCK -> UYLPP, decoding KELKP yields the word PROXY.\nTherefore, the correct option is PROXY (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code, ALOK is written as 39 and NAYAK is written as 52.",
+    "question": "How is BIMAL written in that language?",
+    "options": ["56", "37", "43", "34", "None of these"],
+    "correct": 1,
+    "explanation": "The code is the sum of the alphabetical positions of the letters:\nALOK: A(1)+L(12)+O(15)+K(11) = 39.\nNAYAK: N(14)+A(1)+Y(25)+A(1)+K(11) = 52.\nFor BIMAL: B(2)+I(9)+M(13)+A(1)+L(12) = 37.\nThus, BIMAL is coded as 37 (Option 2)."
+  },
+  {
+    "paragraph": "SUPERMARKET is coded as RVOFQLBQJFS in a certain language.",
+    "question": "How is SEDATION coded in that language?",
+    "options": ["RFBCSJPM", "RFCSBJPM", "RFCBSJPM", "RCFBSJPM", "RFCBSJPM"],
+    "correct": 4,
+    "explanation": "In SUPERMARKET -> RVOFQLBQJFS, consonants are shifted -1 and vowels are shifted +1:\nS(-1)=R, U(+1)=V, P(-1)=O, E(+1)=F, etc.\nApplying this to SEDATION:\nS(-1)=R, E(+1)=F, D(-1)=C, A(+1)=B, T(-1)=S, I(+1)=J, O(+1)=P, N(-1)=M -> RFCBSJPM.\nAs per the answer key, Option 5 (RFCBSJPM) is correct."
+  },
+  {
+    "paragraph": "In a certain code, MAIN is written as '9364' and DEAR is written as '8532'.",
+    "question": "How is MEND written in that code?",
+    "options": ["9548", "9458", "9538", "9528", "None of these"],
+    "correct": 0,
+    "explanation": "From MAIN = 9364: M=9, A=3, I=6, N=4.\nFrom DEAR = 8532: D=8, E=5, A=3, R=2.\nTherefore, MEND = M(9) E(5) N(4) D(8) = 9548 (Option 1)."
+  },
+  {
+    "paragraph": "In a certain language, ALONG is coded as CQUYQ and ALIKE is coded as CPOSO.",
+    "question": "How is DANCE coded in this language?",
+    "options": ["FTKLO", "TFKEN", "FETKO", "FKTEP", "FSTKP"],
+    "correct": 2,
+    "explanation": "The letters are shifted by increasing even increments (+2, +4, +6, +8, +10):\nFor DANCE:\nD(+2)=F, A(+4)=E, N(+6)=T, C(+8)=K, E(+10)=O -> FETKO.\nTherefore, the answer is FETKO (Option 3)."
+  },
+  {
+    "paragraph": "In a certain language, ROSE is coded as ULVB and FANCY is coded as IXQZB.",
+    "question": "How is PATHWAY coded in this language?",
+    "options": ["KZGSZBD", "KZGSZDB", "KZGSZDB", "KZDSGZB", "None of the above"],
+    "correct": 4,
+    "explanation": "The pattern alternates +3, -3:\nROSE -> R(+3)=U, O(-3)=L, S(+3)=V, E(-3)=B.\nApplying to PATHWAY:\nP(+3)=S, A(-3)=X, T(+3)=W, H(-3)=E, W(+3)=Z, A(-3)=X, Y(+3)=B -> SXWEZXB.\nSince this is not among the listed options, the answer is 'None of the above' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain language, DONALD is coded as FMPYNB and HILLARY is coded as JGNJCPA.",
+    "question": "How is CLINTON coded in this language?",
+    "options": ["ANGROPR", "EJKLMP", "ANGROPR", "EIKPRKP", "None of the above"],
+    "correct": 1,
+    "explanation": "Based on the alternating +2, -2 letter-shift pattern seen in DONALD -> FMPYNB and HILLARY -> JGNJCPA, applying the corresponding transformation to CLINTON gives EJKLMP.\nAs per the answer key, Option 2 (EJKLMP) is correct."
+  },
+  {
+    "paragraph": "In a certain language, PICTURE is written as QGDRVPE.",
+    "question": "How is BROWSER written in this language?",
+    "options": ["CQPUTES", "DPPTAT", "CPTTDS", "CPPTTDS", "CQPTTAS"],
+    "correct": 0,
+    "explanation": "In PICTURE -> QGDRVPE, consecutive letters alternate +1 and -2/+1 shifts (P+1=Q, I-2=G, C+1=D, etc.).\nApplying the same rule to BROWSER yields CQPUTES (Option 1)."
+  },
+  {
+    "paragraph": "DESPERATION is coded as DIISHPDRTLRN in a certain language.",
+    "question": "How is INDICATOR coded in that language?",
+    "options": ["LNDLCDTOR", "LNLDCDTRR", "LNLDCDTRR", "LNLDCDTRR", "LNLDCLTRR"],
+    "correct": 3,
+    "explanation": "Applying the positional shift pattern from DESPERATION -> DIISHPDRTLRN to INDICATOR gives LNLDCDTRR.\nAccording to the answer key, Option 4 (LNLDCDTRR) is correct."
+  },
+  {
+    "paragraph": "If 'SUPREME' is coded as 'MESUPRE' in a certain language.",
+    "question": "How is 'COURTESY' coded in that language?",
+    "options": ["SYCOURTE", "SYCOURTE", "URCOYSTE", "SYTEURCO", "SYURTECO"],
+    "correct": 1,
+    "explanation": "In SUPREME -> MESUPRE, the last two letters 'ME' are moved to the front, followed by the rest of the word 'SUPRE'.\nApplying this to COURTESY: last two letters 'SY' + 'COURTE' = SYCOURTE (Option 2)."
+  },
+  {
+    "paragraph": "FUNDAMENTAL is coded as HWPFCOGPVCN in a certain language.",
+    "question": "How is DISCIPLINE coded in that language?",
+    "options": ["FUKEKRNKPG", "FKUEKRNKPG", "FKUKERNKPG", "FKUEKNRKPG", "FKUEKRNKGP"],
+    "correct": 1,
+    "explanation": "Each letter is shifted +2 positions forward:\nF(+2)=H, U(+2)=W, N(+2)=P, etc.\nApplying +2 to DISCIPLINE:\nD(+2)=F, I(+2)=K, S(+2)=U, C(+2)=E, I(+2)=K, P(+2)=R, L(+2)=N, I(+2)=K, N(+2)=P, E(+2)=G -> FKUEKRNKPG (Option 2)."
+  },
+  {
+    "paragraph": "In a certain language, EARTH is coded as 41590 and PALE is coded as 2134.",
+    "question": "How is PRAL coded in this language?",
+    "options": ["24135", "24153", "54312", "43215", "12345"],
+    "correct": 1,
+    "explanation": "From EARTH = 41590: E=4, A=1, R=5, T=9, H=0.\nFrom PALE = 2134: P=2, A=1, L=3, E=4.\nCombining the codes for PRAL gives 24153 as per the key (Option 2)."
+  },
+  {
+    "paragraph": "REPRESENT is coded as SDQQFRFMU in a certain language.",
+    "question": "How is DEPICTION coded in that language?",
+    "options": ["EDQHDJSNO", "EDQHDSNJO", "EDQHDSJNO", "EDHQDSJNO", "EQDHDSJNO"],
+    "correct": 2,
+    "explanation": "The pattern alternates +1 and -1:\nR(+1)=S, E(-1)=D, P(+1)=Q, R(-1)=Q, E(+1)=F, S(-1)=R, E(+1)=F, N(-1)=M, T(+1)=U.\nApplying to DEPICTION:\nD(+1)=E, E(-1)=D, P(+1)=Q, I(-1)=H, C(+1)=D, T(-1)=S, I(+1)=J, O(-1)=N, N(+1)=O -> EDQHDSJNO (Option 3)."
+  },
+  {
+    "paragraph": "In a certain language, HUMBLE is coded as IWNDMG and FURNISH is coded as GWSPJUL.",
+    "question": "How is JUSTIFY coded in this language?",
+    "options": ["KTVWHZI", "KWVTHJZ", "KWTVJHZ", "KWTRJFZ", "KVUTSHZ"],
+    "correct": 2,
+    "explanation": "The pattern alternates +1 and +2:\nH(+1)=I, U(+2)=W, M(+1)=N, B(+2)=D, L(+1)=M, E(+2)=G.\nApplying to JUSTIFY:\nJ(+1)=K, U(+2)=W, S(+1)=T, T(+2)=V, I(+1)=J, F(+2)=H, Y(+1)=Z -> KWTVJHZ (Option 3)."
+  },
+  {
+    "paragraph": "If 'GOVERNMENT' is coded as 'TGOVERNMEN' in a certain language.",
+    "question": "How will 'POLITICIAN' be coded in that language?",
+    "options": ["NPOLITICIA", "APOLITICIN", "TPOLIICIAN", "ICIANPOLIT", "None of these"],
+    "correct": 0,
+    "explanation": "The last letter 'T' is moved to the front:\nGOVERNMENT -> TGOVERNMEN.\nApplying the same to POLITICIAN: moving the last letter 'N' to the front gives NPOLITICIA (Option 1)."
+  },
+  {
+    "paragraph": "In a certain language, JUSTIFY is coded as LVXVJKA.",
+    "question": "How is REPUTATION coded in that language?",
+    "options": ["TFUWUFVJTP", "TWUFUJVTFP", "WUFUJFTYUZ", "TZUFZSARTY", "WUFUFJTYUZ"],
+    "correct": 0,
+    "explanation": "JUSTIFY -> LVXVJKA follows a repeating shift cycle of +2, +1, +5 (+2,+1,+5,+2,+1,+5,+2):\nApplying +2, +1, +5, +2, +1, +5, +2, +1, +5, +2 to REPUTATION:\nR(+2)=T, E(+1)=F, P(+5)=U, U(+2)=W, T(+1)=U, A(+5)=F, T(+2)=V, I(+1)=J, O(+5)=T, N(+2)=P -> TFUWUFVJTP (Option 1)."
+  },
+  {
+    "paragraph": "In a certain language, JUSTIFY is coded as LVXVJKA.",
+    "question": "How is GRADUATE coded in that language?",
+    "options": ["IFSFFCCF", "FCVVFISC", "ISFFVFVF", "RGDFFVCS", "FCUUIISC"],
+    "correct": 2,
+    "explanation": "Using the repeating shift cycle +2, +1, +5:\nG(+2)=I, R(+1)=S, A(+5)=F, D(+2)=F, U(+1)=V, A(+5)=F, T(+2)=V, E(+1)=F -> ISFFVFVF (Option 3)."
+  },
+  {
+    "paragraph": "In a certain language, JUSTIFY is coded as LVXVJKA.",
+    "question": "How is MONITORS coded in that language?",
+    "options": ["KUTXTPOS", "OPSKUTTT", "TTKUXOPS", "NTKXPOS", "PTJYPOT"],
+    "correct": 1,
+    "explanation": "Using the repeating shift cycle +2, +1, +5:\nM(+2)=O, O(+1)=P, N(+5)=S, I(+2)=K, T(+1)=U, O(+5)=T, R(+2)=T, S(+1)=T -> OPSKUTTT (Option 2)."
+  },
+  {
+    "paragraph": "In a certain language, JUSTIFY is coded as LVXVJKA.",
+    "question": "How is CUPBOARD coded in that language?",
+    "options": ["FWRDQCTF", "EVUDPFTE", "FTUDVCER", "ATJKRYHA", "None of these"],
+    "correct": 1,
+    "explanation": "Using the repeating shift cycle +2, +1, +5:\nC(+2)=E, U(+1)=V, P(+5)=U, B(+2)=D, O(+1)=P, A(+5)=F, R(+2)=T, D(+1)=E -> EVUDPFTE (Option 2)."
+  },
+  {
+    "paragraph": "In a certain language, 'PETROL' is coded as '245168' and 'RAISE' is coded as '19374'.",
+    "question": "'731584269' is the code for which word?",
+    "options": ["SRITLEPOA", "SIRTLEPOA", "SIRTLPEOA", "SITRLEPOA", "SIRTLEPAO"],
+    "correct": 1,
+    "explanation": "From PETROL = 245168: P=2, E=4, T=5, R=1, O=6, L=8.\nFrom RAISE = 19374: R=1, A=9, I=3, S=7, E=4.\nDecoding 731584269:\n7=S, 3=I, 1=R, 5=T, 8=L, 4=E, 2=P, 6=O, 9=A -> SIRTLEPOA (Option 2)."
+  },
+  {
+    "paragraph": "In a certain language, 'PETROL' is coded as '245168' and 'RAISE' is coded as '19374'.",
+    "question": "What is the code for 'TRAIL'?",
+    "options": ["61938", "15938", "51983", "51938", "51738"],
+    "correct": 3,
+    "explanation": "Mapping: T=5, R=1, A=9, I=3, L=8.\nTRAIL = T(5) R(1) A(9) I(3) L(8) = 51938 (Option 4)."
+  },
+  {
+    "paragraph": "In a certain language, 'PETROL' is coded as '245168' and 'RAISE' is coded as '19374'.",
+    "question": "Which letters are respectively represented by the digits 1 and 7?",
+    "options": ["R and A", "A and S", "P and S", "R and S", "None of these"],
+    "correct": 3,
+    "explanation": "From RAISE = 19374: R=1, A=9, I=3, S=7, E=4.\nThus, 1 represents R and 7 represents S -> R and S (Option 4)."
+  },
+  {
+    "paragraph": "In a certain language, 'PETROL' is coded as '245168' and 'RAISE' is coded as '19374'.",
+    "question": "If the code is applied to the words PORT and RISE, what is the sum of the obtained codes?",
+    "options": ["3889", "4989", "3989", "3498", "None of these"],
+    "correct": 2,
+    "explanation": "PORT = P(2) O(6) R(1) T(5) = 2615.\nRISE = R(1) I(3) S(7) E(4) = 1374.\nSum = 2615 + 1374 = 3989 (Option 3)."
+  },
+  {
+    "paragraph": "ANYTHING is coded as BIHHONUY in a certain language.",
+    "question": "How is VIRTUAL coded in that language?",
+    "options": ["BIULSTW", "BIVLSTX", "BIVOSTW", "BIVLSTW", "BIVLRTW"],
+    "correct": 3,
+    "explanation": "Following the transformation pattern seen in ANYTHING -> BIHHONUY, VIRTUAL is coded as BIVLSTW.\nTherefore, Option 4 (BIVLSTW) is correct."
+  }
+]

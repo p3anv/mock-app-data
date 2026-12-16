@@ -1,0 +1,142 @@
+[
+  {
+    "paragraph": "In a certain language, 'put tir fin' means 'delicious juicy fruit'; 'tie dip sig' means 'beautiful white lily', and 'sig lon fin' means 'lily and fruit'.",
+    "question": "What is the code for 'and'?",
+    "options": ["Dip", "Tir", "Fin", "Lon", "Sig"],
+    "correct": 3,
+    "explanation": "Comparing 'tie dip sig' (beautiful white lily) and 'sig lon fin' (lily and fruit), the common word is 'lily' and common code is 'sig'.\nComparing 'put tir fin' (delicious juicy fruit) and 'sig lon fin', the common word is 'fruit' and common code is 'fin'.\nIn the third statement 'sig lon fin', the remaining code 'lon' corresponds to 'and' (present only in the third statement).\nHence, 'and' = 'lon' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain language, 'ahn plt vsq' means 'monkey like banana'; 'plt slw yeo' means 'banana is fruit', and 'xsa ahn yeo' means 'monkey eat fruit'.",
+    "question": "What is the code for 'eat'?",
+    "options": ["ahn", "slw", "yeo", "xsa", "plt"],
+    "correct": 3,
+    "explanation": "The word 'eat' is present only in the third sentence ('xsa ahn yeo').\nSimilarly, the code 'xsa' is present only in the third code.\nHence, 'eat' = 'xsa' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain language, 'dom pul ta' means 'bring hot food'; 'pul fir sop' means 'food is good' and 'tak da sop' means 'good bright boy'.",
+    "question": "Which of these means 'hot' in that language?",
+    "options": ["Dom", "Pul", "Ta", "Sop", "Cannot be determined"],
+    "correct": 4,
+    "explanation": "From the first and second sentences, the common word is 'food' and common code is 'pul', so 'food' = 'pul'.\n'Bring' and 'hot' are present only in the first sentence, so each can be coded as 'dom' or 'ta', i.e., 'hot' = 'dom' or 'ta'.\nThus, the exact code cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain language, 'smoke is injurious' is written as 'hu sa tu', 'Suhas smoke everyday' is written as 'tu ka ja' and 'drinking is good' is written as 'la du hu'.",
+    "question": "How is 'Suhas' written in that language?",
+    "options": ["ka", "ja", "ka or ja", "Data inadequate", "None of these"],
+    "correct": 2,
+    "explanation": "From the first and second sentences, 'smoke' = 'tu'.\n'Suhas' and 'everyday' are present only in the second sentence, and 'ka' and 'ja' are present only in its code.\nHence, each can be coded as 'ka' or 'ja', i.e., 'Suhas' = 'ka' or 'ja' (Option 3)."
+  },
+  {
+    "paragraph": "In a certain language, 'go there' is written as 'kd bd', 'there and here' is written as 'bd gd od' and 'come here' is written as 'gd ld'.",
+    "question": "How is 'and' written in that language?",
+    "options": ["dg", "od", "od or dg", "Data inadequate", "None of these"],
+    "correct": 1,
+    "explanation": "From the first and second statements, 'there' = 'bd'.\nFrom the second and third statements, 'here' = 'gd'.\nTherefore, in the second statement 'bd gd od', the remaining code 'od' stands for 'and' (Option 2)."
+  },
+  {
+    "paragraph": "In a certain language, 'joo doo foo' is written as 'Cricket is better', 'foo xoo woo' is written as 'Football is good' and 'woo doo hoo' is written as 'Cricket and Football'.",
+    "question": "Which of the following is written as 'good' in that language?",
+    "options": ["xoo", "woo", "xoo or woo", "Data inadequate", "None of these"],
+    "correct": 0,
+    "explanation": "From the first and second statements, common word 'is' and common code 'foo' -> 'is' = 'foo'.\nFrom the second and third statements, common word 'Football' and common code 'woo' -> 'Football' = 'woo'.\nIn the second statement 'foo xoo woo', the remaining code 'xoo' corresponds to 'good' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain coding system 'Red stands for anger' is written as 'mail tail bail pail' and 'Green stands for prosperity' is written as 'tail rail sail bail'.",
+    "question": "What can be the coded form of 'Stand for yourself' in this system?",
+    "options": ["Tail bail nail", "Jail bail tail", "Tail hail bail", "More than one of above", "Cannot be determined"],
+    "correct": 4,
+    "explanation": "The words 'stands' and 'for' are common to the two sentences while 'tail' and 'bail' are common to the codes.\nHence, 'stands' and 'for' are coded as 'tail' and 'bail' in no specific order.\nSince the word in the required sentence is 'stand' and not 'stands', the codes 'tail' or 'bail' cannot be used for it. Thus, the required code can have only one word out of 'tail' and 'bail', eliminating options 1, 2, and 3.\nHence, the code for 'stand' and 'yourself' cannot be found (Option 5)."
+  },
+  {
+    "paragraph": "In a certain language, 'gogo is smart' means 'a n d' and 'gogo eats apples' means 'a c e'.",
+    "question": "What can be the code for 'smart apples' in that code?",
+    "options": ["n c", "e d", "n e", "d c", "All of the above"],
+    "correct": 4,
+    "explanation": "'Gogo' is the only word common to both sentences and 'a' is the only code common, so 'gogo' = 'a'.\nHence, 'is' = 'n' or 'd', 'smart' = 'n' or 'd', 'eats' = 'c' or 'e', and 'apples' = 'c' or 'e'.\nThus, all four combinations (n c, e d, n e, d c) given in options 1–4 are valid (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language, 'rib nit ka' means 'telephone is essential', 'sin fa de' means 'regular good service' and 'rib sin' means 'essential service'.",
+    "question": "How will 'regular service' be written in that code language?",
+    "options": ["Sin fa", "Sin de", "Rib sin", "Data inadequate", "None of these"],
+    "correct": 3,
+    "explanation": "The word common to the second and third sentences is 'service' and the code common to both is 'sin', so 'service' = 'sin'.\nThe code for 'regular' could be 'fa' or 'de' from the second sentence. However, neither code appears in any other sentence, so the unique code for 'regular' cannot be identified.\nHence, the given data is inadequate to answer the question (Option 4)."
+  },
+  {
+    "paragraph": "If 'ri da ne lo' means 'temple is far away', 'da mi' means 'going away' and 'ri lo ka' means 'she is far'.",
+    "question": "What does 'ka mi lo da ri' mean?",
+    "options": ["is she away far temple", "she is going far away", "going far away from temple", "temple is going far away", "Cannot be determined"],
+    "correct": 1,
+    "explanation": "From the first and second statements, 'away' = 'da'.\nFrom the second statement, 'going' = 'mi'.\nFrom the first and third statements, 'is' and 'far' = 'ri' and 'lo' in no specific order.\nThus, from the third statement, 'she' = 'ka'.\nTherefore, 'ka mi lo da ri' means 'she is going far away' (Option 2)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'boys are good' means 'cit ka tee'\n2. 'cricket and boys' means 'ta tee mot'\n3. 'girls play cricket' means 'mot lon pi'\n4. 'girls play good' means 'cit pi lon'",
+    "question": "What is the code for 'play' in this language?",
+    "options": ["pi", "lon", "cit", "pi or lon", "pi or cit"],
+    "correct": 3,
+    "explanation": "From (1) and (2): 'boys' = 'tee'.\nFrom (2) and (3): 'cricket' = 'mot'.\nHence, from (2): 'and' = 'ta'.\nFrom (1) and (4): 'good' = 'cit'.\nHence, from (1): 'are' = 'ka'.\nHence, from (3) and (4): 'girls' = 'pi'/'lon' and 'play' = 'pi'/'lon'.\nThus, 'play' is coded as 'pi or lon' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'boys are good' means 'cit ka tee'\n2. 'cricket and boys' means 'ta tee mot'\n3. 'girls play cricket' means 'mot lon pi'\n4. 'girls play good' means 'cit pi lon'",
+    "question": "What is the code for 'boys' in this language?",
+    "options": ["tee", "ta", "cit", "ka", "mot"],
+    "correct": 0,
+    "explanation": "From statements (1) and (2), 'boys' is the only common word and 'tee' is the only common code.\nHence, 'boys' = 'tee' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'boys are good' means 'cit ka tee'\n2. 'cricket and boys' means 'ta tee mot'\n3. 'girls play cricket' means 'mot lon pi'\n4. 'girls play good' means 'cit pi lon'",
+    "question": "Which word is coded as 'mot'?",
+    "options": ["cricket", "girls", "play", "boys", "and"],
+    "correct": 0,
+    "explanation": "From statements (2) and (3), 'cricket' is the only common word and 'mot' is the only common code.\nHence, 'cricket' = 'mot' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'boys are good' means 'cit ka tee'\n2. 'cricket and boys' means 'ta tee mot'\n3. 'girls play cricket' means 'mot lon pi'\n4. 'girls play good' means 'cit pi lon'",
+    "question": "'Pi lon' represents which phrase in this code?",
+    "options": ["and good", "boys are", "good cricket", "girls are", "girls play"],
+    "correct": 4,
+    "explanation": "From statements (3) and (4), 'girls' and 'play' are common words, corresponding to 'pi' and 'lon'.\nHence, 'pi lon' represents 'girls play' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'boys are good' means 'cit ka tee'\n2. 'cricket and boys' means 'ta tee mot'\n3. 'girls play cricket' means 'mot lon pi'\n4. 'girls play good' means 'cit pi lon'",
+    "question": "How is cricket coded in this language?",
+    "options": ["tee", "mot", "ta", "cit", "None of the above"],
+    "correct": 1,
+    "explanation": "From statements (2) and (3), the common word 'cricket' corresponds to the common code 'mot'.\nHence, 'cricket' = 'mot' (Option 2)."
+  },
+  {
+    "paragraph": "In a certain code:\n1. 'too important job' is written as '9 5 3'.\n2. 'important to do' is written as '4 5 2'.\n3. 'do the job' is written as '2 3 8'.",
+    "question": "What is the code for 'to'?",
+    "options": ["5", "4", "3", "2", "None of the above"],
+    "correct": 1,
+    "explanation": "From (1) and (2): 'important' = 5.\nFrom (2) and (3): 'do' = 2.\nHence, in (2), the remaining code 'to' = 4 (Option 2)."
+  },
+  {
+    "paragraph": "In a certain code:\n1. 'too important job' is written as '9 5 3'.\n2. 'important to do' is written as '4 5 2'.\n3. 'do the job' is written as '2 3 8'.",
+    "question": "What does '89' stand for?",
+    "options": ["the too", "too do", "important too", "to too", "to do"],
+    "correct": 0,
+    "explanation": "From (1) and (3): 'job' = 3.\nFrom (1): 'too' = 9.\nFrom (3): 'the' = 8.\nHence, '89' stands for 'the too' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code:\n1. 'too important job' is written as '9 5 3'.\n2. 'important to do' is written as '4 5 2'.\n3. 'do the job' is written as '2 3 8'.",
+    "question": "What is the code for 'too'?",
+    "options": ["4", "5", "3", "9", "8"],
+    "correct": 3,
+    "explanation": "From (1) and (3), 'job' = 3. Thus, in (1), 'too' = 9 (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code:\n1. 'too important job' is written as '9 5 3'.\n2. 'important to do' is written as '4 5 2'.\n3. 'do the job' is written as '2 3 8'.",
+    "question": "Which of the following represents 'job important'?",
+    "options": ["35", "29", "53", "84", "39"],
+    "correct": 0,
+    "explanation": "From the earlier steps, 'job' = 3 and 'important' = 5.\nTherefore, 'job important' is represented by '35' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code:\n1. 'too important job' is written as '9 5 3'.\n2. 'important to do' is written as '4 5 2'.\n3. 'do the job' is written as '2 3 8'.",
+    "question": "What is the code for 'do'?",
+    "options": ["3", "2", "5", "2 or 3", "2 or 5"],
+    "correct": 1,
+    "explanation": "From statements (2) and (3), 'do' is the common word and '2' is the common code.\nHence, 'do' = 2 (Option 2)."
+  }
+]

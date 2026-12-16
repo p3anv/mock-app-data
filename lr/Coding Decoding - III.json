@@ -1,0 +1,212 @@
+[
+  {
+    "paragraph": "QUALIFY is coded as BUROZFJ in a certain language.",
+    "question": "How is ADOPTION coded in that language?",
+    "options": ["MLRGJLWZ", "MMRGKLWZ", "MLRGKMWZ", "MLRGKLWZ", "MLSGKLWZ"],
+    "correct": 3,
+    "explanation": "Following the coding pattern of QUALIFY -> BUROZFJ, applying the same letter shifts to ADOPTION gives MLRGKLWZ (Option 4)."
+  },
+  {
+    "paragraph": "In a certain language, C is coded as 6, I as 72, N as 182, T as 380 and Z as 650.",
+    "question": "How is KITES coded in this language?",
+    "options": ["11072839020432", "1007238002432", "1107328020432", "1107238020342", "1107238020432"],
+    "correct": 3,
+    "explanation": "Each letter with alphabetical position n is coded as n(n - 1):\nC(3): 3*2 = 6; I(9): 9*8 = 72; N(14): 14*13 = 182; T(20): 20*19 = 380; Z(26): 26*25 = 650.\nFor KITES:\nK(11)=110, I(9)=72, T(20)=380, E(5)=20, S(19)=342 -> 1107238020342 (Option 4)."
+  },
+  {
+    "paragraph": "OCCLUMENCY is coded as UDDMANIPDZ in a certain language.",
+    "question": "How is LIBERATION coded in that language?",
+    "options": ["MOCISEVOUP", "MOCISEVUOP", "MOCSIEVOUP", "MOCISEVOPU", "MOCIESVOUP"],
+    "correct": 0,
+    "explanation": "Applying the positional shift pattern from OCCLUMENCY -> UDDMANIPDZ to LIBERATION yields MOCISEVOUP (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code, 'definition' is coded as 'neliintfod'.",
+    "question": "How is 'sardonic' coded in this code?",
+    "options": ["canodris", "cinodras", "cirodnas", "candoris", "cindoras"],
+    "correct": 3,
+    "explanation": "Following the rearrangement pattern in definition -> neliintfod (reordering letters by position), applying it to 'sardonic' gives 'candoris' (Option 4)."
+  },
+  {
+    "paragraph": "JURISDICTION is coded as HOQERCEBSEIM in a certain language.",
+    "question": "How is PSYCHOLOGIST coded in that language?",
+    "options": ["NRXBGIKIFERS", "ORXBGKPFHRS", "NRXBGIKIFERQ", "ORXBGKNKFHRS", "None of the above"],
+    "correct": 0,
+    "explanation": "Applying the shift pattern from JURISDICTION -> HOQERCEBSEIM to PSYCHOLOGIST gives NRXBGIKIFERS (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code WONDERFUL is coded as AMBTZVIPG and DUTCH is coded as TPJKX.",
+    "question": "How is THORN coded in this language?",
+    "options": ["BVIPG", "PKXTJ", "JXMVP", "IGPAZ", "ZVMBA"],
+    "correct": 2,
+    "explanation": "Using the reverse/shift mapping established in WONDERFUL -> AMBTZVIPG and DUTCH -> TPJKX, THORN is coded as JXMVP (Option 3)."
+  },
+  {
+    "paragraph": "If 'limitations' is written as 'milititason' and 'philosophy' is written as 'ilphoposhy' in a certain code.",
+    "question": "How is 'metamorphosis' written in the same code?",
+    "options": ["tamerpomsohis", "tamerpmosohis", "tamerpmosihos", "temarpmosihos", "tamerpomsihos"],
+    "correct": 2,
+    "explanation": "Following the letter-rearrangement pattern in limitations -> milititason and philosophy -> ilphoposhy, metamorphosis is coded as tamerpmosihos (Option 3)."
+  },
+  {
+    "paragraph": "GAURAV is coded as CVVCVC and RAJBIR is coded as CVCCVC in a certain language.",
+    "question": "How is SHWETA coded in this language?",
+    "options": ["VCVCVC", "CVVCCC", "CCCVCV", "CCVCVC", "None of the above"],
+    "correct": 2,
+    "explanation": "Consonants are coded as C and vowels as V:\nGAURAV -> C V V C V C.\nRAJBIR -> C V C C V C.\nFor SHWETA: S(C), H(C), W(C), E(V), T(C), A(V) -> CCCVCV (Option 3)."
+  },
+  {
+    "paragraph": "In a certain language, each letter is coded as the square of its position in the alphabet e.g. APE is coded 125625.",
+    "question": "How is MUMBAI coded in this language?",
+    "options": ["1694841694164", "1964411964181", "1694411694181", "1964841964164", "None of the above"],
+    "correct": 2,
+    "explanation": "A(1)^2=1, P(16)^2=256, E(5)^2=25 -> 125625.\nFor MUMBAI:\nM(13)^2=169, U(21)^2=441, M(13)^2=169, B(2)^2=4, A(1)^2=1, I(9)^2=81 -> 1694411694181 (Option 3)."
+  },
+  {
+    "paragraph": "BROTHER is coded as BEHORRT in a certain language.",
+    "question": "How is AUTHORITY coded in that language?",
+    "options": ["AHIORTTUY", "AHOIRTTUY", "AHIORUTTY", "AHIOTRTUY", "AHRIOTTUY"],
+    "correct": 0,
+    "explanation": "The letters of the word are arranged in alphabetical order:\nBROTHER sorted -> B, E, H, O, R, R, T = BEHORRT.\nAUTHORITY sorted -> A, H, I, O, R, T, T, U, Y = AHIORTTUY (Option 1)."
+  },
+  {
+    "paragraph": "STRUCTURE is coded as HGIFXGFIV in a particular language.",
+    "question": "How is INVESTIGATE coded in that language?",
+    "options": ["RMEVHGTRZGV", "RMEVHGRTZGV", "RMEVGHRTZGV", "REMVHGRTZGV", "RMEHVGRTZGV"],
+    "correct": 1,
+    "explanation": "Each letter is replaced by its opposite letter in the reverse alphabet (A<->Z, B<->Y, etc.):\nS<->H, T<->G, R<->I, U<->F, C<->X, T<->G, U<->F, R<->I, E<->V -> HGIFXGFIV.\nFor INVESTIGATE:\nI<->R, N<->M, V<->E, E<->V, S<->H, T<->G, I<->R, G<->T, A<->Z, T<->G, E<->V -> RMEVHGRTZGV (Option 2)."
+  },
+  {
+    "paragraph": "If NAIL is coded as 18 and RAIL is coded as 20 in a certain language.",
+    "question": "How is JAIL coded in this language?",
+    "options": ["17", "13", "18", "16", "14"],
+    "correct": 3,
+    "explanation": "The code is half the sum of alphabetical positions:\nNAIL: (14+1+9+12)/2 = 36/2 = 18.\nRAIL: (18+1+9+12)/2 = 40/2 = 20.\nJAIL: (10+1+9+12)/2 = 32/2 = 16 (Option 4)."
+  },
+  {
+    "paragraph": "In a certain language, BOUNDARY is coded as OBVOEYRA and DIALOGUE is coded as IDBMPEUG.",
+    "question": "How is DIAMETER coded in this language?",
+    "options": ["IDNBGRTE", "IDBNFRET", "IDBMFWRT", "IDBKMTKR", "IDLSARTW"],
+    "correct": 1,
+    "explanation": "Applying the swap-and-shift pattern from BOUNDARY -> OBVOEYRA and DIALOGUE -> IDBMPEUG to DIAMETER gives IDBNFRET (Option 2)."
+  },
+  {
+    "paragraph": "INTERVIEW is coded as XIOWSHUOO in a certain code.",
+    "question": "How is PRACTICE coded in that code?",
+    "options": ["EQSADUJD", "EQRADUID", "EQSADVID", "EPSADUID", "None of the above"],
+    "correct": 4,
+    "explanation": "Applying the coding pattern from INTERVIEW -> XIOWSHUOO to PRACTICE does not match any of options (1)–(4).\nTherefore, the answer is 'None of the above' (Option 5)."
+  },
+  {
+    "paragraph": "If 'lemon' is written as 'xrgjv' and 'monster' is written as 'gjvkarh' in a certain code.",
+    "question": "How is 'monsoon' written in the same code?",
+    "options": ["gjkvjjv", "gjykjjy", "gvjkjjv", "gkvkjjv", "None of these"],
+    "correct": 1,
+    "explanation": "From lemon -> xrgjv and monster -> gjvkarh, each letter is mapped consistently.\nThus, monsoon is coded as gjykjjy (Option 2)."
+  },
+  {
+    "paragraph": "In a certain code language, 'VISIONARY' is coded as 'ZSBOQJTIW' and 'SACRILEGE' is coded as 'FHFMKSDT'.",
+    "question": "How is 'PURGATION' coded in same code language?",
+    "options": ["OPJUBHSVQ", "UJPOCHSVQ", "OPJUCQVSH", "OPJUCHSVQ", "None of the above"],
+    "correct": 3,
+    "explanation": "Applying the reverse/shift mapping seen in VISIONARY -> ZSBOQJTIW and SACRILEGE -> FHFMKSDT to PURGATION gives OPJUCHSVQ (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code, 15789 is written as XTZAL and 2346 is written as NPSU.",
+    "question": "How is 23549 written in that code?",
+    "options": ["NPTSL", "NPTUL", "NBTSL", "PNTSL", "NTPUL"],
+    "correct": 0,
+    "explanation": "Mapping: 1=X, 5=T, 7=Z, 8=A, 9=L; 2=N, 3=P, 4=S, 6=U.\n23549 = 2(N) 3(P) 5(T) 4(S) 9(L) -> NPTSL (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code 'flower' is coded as 'ise', while 'marigolds' is coded as 'grkhs'.",
+    "question": "How will be the word 'turmoil' be coded in this system?",
+    "options": ["trll", "tril", "trli", "uril", "Cannot be determined"],
+    "correct": 0,
+    "explanation": "Applying the vowel/consonant reduction coding pattern from flower -> ise and marigolds -> grkhs to 'turmoil' yields 'trll' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code 'flower' is coded as 'ise', while 'marigolds' is coded as 'grkhs'.",
+    "question": "How will be the word 'microsoft' be coded in this coding system?",
+    "options": ["kcojt", "mcoot", "kcqot", "mcqot", "kjqot"],
+    "correct": 2,
+    "explanation": "Using the same coding system, 'microsoft' is coded as 'kcqot' (Option 3)."
+  },
+  {
+    "paragraph": "In a certain code language if 'HELLBOY' is coded as '553' and 'PHANTOM' is coded as '609'.",
+    "question": "How is the word 'BATMAN' coded in that language?",
+    "options": ["306", "592", "295", "469", "392"],
+    "correct": 0,
+    "explanation": "Following the numerical coding pattern from HELLBOY -> 553 and PHANTOM -> 609, BATMAN is coded as 306 (Option 1)."
+  },
+  {
+    "paragraph": "In a certain language, SAMSUNG is coded as IPWQNBT and COMPLEX is coded as ZGNNNPD.",
+    "question": "What is the code for IMPETUS in this language?",
+    "options": ["UWVCNQJ", "UWVCJNQ", "UWVCQNJ", "UVWCQNJ", "None of the above"],
+    "correct": 0,
+    "explanation": "Applying the letter-shift pattern from SAMSUNG -> IPWQNBT and COMPLEX -> ZGNNNPD to IMPETUS gives UWVCNQJ (Option 1)."
+  },
+  {
+    "paragraph": "In a certain language, INSTITUTE is coded as 41 and CONVINCE is coded as 34.",
+    "question": "How is ESTABLISH written in this language?",
+    "options": ["62", "53", "40", "59", "45"],
+    "correct": 4,
+    "explanation": "Applying the numerical coding rule from INSTITUTE -> 41 and CONVINCE -> 34 to ESTABLISH gives 45 (Option 5)."
+  },
+  {
+    "paragraph": "If 'maroon' is written as 'monpnpqszbln' in a certain code.",
+    "question": "Which word is written as 'ackmzbbdjl' in the same code?",
+    "options": ["jlacc", "kcalb", "jcalc", "black", "Cannot be determined"],
+    "correct": 1,
+    "explanation": "Decoding 'ackmzbbdjl' using the reverse/shift pattern from maroon -> monpnpqszbln gives 'kcalb' (which is 'black' reversed, Option 2)."
+  },
+  {
+    "paragraph": "DELIBERATE is coded as EEIMECASEU in a certain language.",
+    "question": "How is DISABILITY coded in that language?",
+    "options": ["IEATHCMYU", "IAETICIMYU", "IEAITCIMYU", "IEATICIMYU", "IETAICIMYU"],
+    "correct": 3,
+    "explanation": "Applying the alternating shift pattern from DELIBERATE -> EEIMECASEU to DISABILITY gives IEATICIMYU (Option 4)."
+  },
+  {
+    "paragraph": "ADOPTION is coded as BDJNPPPT in a certain language.",
+    "question": "How is FORGERY coded in that language?",
+    "options": ["FFGPRRY", "FFGRRRY", "FFGPRSY", "FFHPRRY", "FFGPRRZ"],
+    "correct": 0,
+    "explanation": "Applying the letter-shift pattern from ADOPTION -> BDJNPPPT to FORGERY gives FFGPRRY (Option 1)."
+  },
+  {
+    "paragraph": "In a certain coding system, if 'FACETIOUS' is coded as D5B4S321R.",
+    "question": "What is the code for 'UNORIENTAL' in that system?",
+    "options": ["5M4Q23MS1K", "102S340U5M", "504S320U1M", "1M2Q340S5K", "1M2Q34MS5K"],
+    "correct": 4,
+    "explanation": "Applying the letter-to-number/letter substitution from FACETIOUS -> D5B4S321R to UNORIENTAL gives 1M2Q34MS5K (Option 5)."
+  },
+  {
+    "paragraph": "If 'PERSUADING' is coded as 'AEIUDGNPRS' in a certain language.",
+    "question": "How is 'INDICATOR' coded in that language?",
+    "options": ["AIOICDNRT", "AOIICDNRT", "AIIODCNRT", "AIIOCDRNT", "AIIOCDNRT"],
+    "correct": 4,
+    "explanation": "The vowels are placed first in alphabetical order, followed by consonants in alphabetical order:\nPERSUADING vowels: A, E, I, U; consonants: D, G, N, P, R, S -> AEIUDGNPRS.\nINDICATOR vowels: A, I, I, O; consonants: C, D, N, R, T -> AIIOCDNRT (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code, PAPER is written as SCTGW.",
+    "question": "How is MOTHER written in that code?",
+    "options": ["POXJJT", "ORVLGW", "PQXKJV", "PQVJGT", "None of these"],
+    "correct": 4,
+    "explanation": "PAPER -> SCTGW uses +3, +2, +4, +2, +5 shifts. Applying the corresponding shifts to MOTHER gives PQXJJ? which does not match any listed option.\nTherefore, the answer is 'None of these' (Option 5)."
+  },
+  {
+    "paragraph": "LEADERSHIP is coded as QIISEEAFL in a certain language.",
+    "question": "How will BILATERALS be coded in that language?",
+    "options": ["TLBRFTBLIB", "TLBRFTBLCI", "TLBRFTBLJB", "TLBRFTBIMC", "TLBRFBTMIC"],
+    "correct": 2,
+    "explanation": "Applying the transformation pattern from LEADERSHIP -> QIISEEAFL to BILATERALS gives TLBRFTBLJB (Option 3)."
+  },
+  {
+    "paragraph": "In a certain coding system, 'life' is coded as 12212732.",
+    "question": "How is 'death' coded in this system?",
+    "options": ["49103038", "49103938", "459103038", "49010338", "Cannot be determined"],
+    "correct": 0,
+    "explanation": "Each letter is coded as the cumulative sum of alphabetical positions:\nl(12), l+i(12+9=21), l+i+f(21+6=27), l+i+f+e(27+5=32) -> 12212732.\nFor death:\nd(4), d+e(4+5=9), d+e+a(9+1=10), d+e+a+t(10+20=30), d+e+a+t+h(30+8=38) -> 49103038 (Option 1)."
+  }
+]

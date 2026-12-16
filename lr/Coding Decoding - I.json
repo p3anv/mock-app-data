@@ -1,0 +1,177 @@
+[
+  {
+    "paragraph": "If 'red' is called 'pink', 'pink' is called 'blue', 'blue' is called 'orange', 'orange' is called 'yellow'.",
+    "question": "What is the colour of sky?",
+    "options": ["Red", "Pink", "Blue", "Orange", "Yellow"],
+    "correct": 3,
+    "explanation": "The natural colour of the sky is blue.\nAccording to the given code, 'blue' is called 'orange'.\nTherefore, the colour of the sky is called 'Orange' (Option 4)."
+  },
+  {
+    "paragraph": "If 'nose' is 'tongue', 'tongue' is 'eye', 'eye' is 'ear', 'ear' is 'hand' and 'hand' is 'leg'.",
+    "question": "With which organ of the body do we hear?",
+    "options": ["hand", "leg", "tongue", "ear", "eye"],
+    "correct": 0,
+    "explanation": "We normally hear with our ears.\nIn the given code, 'ear' is called 'hand'.\nTherefore, we hear with the organ called 'hand' (Option 1)."
+  },
+  {
+    "paragraph": "If 'hand' is called 'leg', 'leg' is called 'stomach', 'stomach' is called 'kidney', 'kidney' is called 'throat'.",
+    "question": "Which organ is used for walking?",
+    "options": ["Hand", "Leg", "Stomach", "Kidney", "Throat"],
+    "correct": 2,
+    "explanation": "We normally walk using our legs.\nAccording to the code, 'leg' is called 'stomach'.\nTherefore, the organ used for walking is called 'Stomach' (Option 3)."
+  },
+  {
+    "paragraph": "If a 'Comet' is called a 'Moon', 'Moon' is called 'Earth', 'Earth' is called 'Sun', 'Sun' is called 'Silky-way' and 'Silky-way' is called 'Glace'.",
+    "question": "Where do human beings reside?",
+    "options": ["Glace", "Moon", "Earth", "Sun", "Silky way"],
+    "correct": 3,
+    "explanation": "Human beings reside on Earth.\nIn the given code, 'Earth' is called 'Sun'.\nTherefore, human beings reside on 'Sun' (Option 4)."
+  },
+  {
+    "paragraph": "If 'I' is called 'We', 'We' is called 'You', 'You' is called 'He', 'He' is called 'She', 'She' is called 'Us'.",
+    "question": "What term is used to refer to myself?",
+    "options": ["I", "She", "We", "He", "Us"],
+    "correct": 2,
+    "explanation": "'Myself' is normally referred to as 'I'.\nAccording to the given code, 'I' is called 'We'.\nTherefore, the term used is 'We' (Option 3)."
+  },
+  {
+    "paragraph": "If 'floor' is called 'walls', 'walls' is called 'ceilings', 'ceilings' is called 'window', 'window' is called 'doors'.",
+    "question": "What is a room's top surface?",
+    "options": ["floor", "walls", "ceilings", "window", "doors"],
+    "correct": 3,
+    "explanation": "A room's top surface is naturally called the ceiling.\nIn the given code, 'ceilings' is called 'window'.\nTherefore, the room's top surface is called 'window' (Option 4)."
+  },
+  {
+    "paragraph": "If cloud is called white, white is called rain, rain is called green, green is called sky, sky is called blue and blue is called water.",
+    "question": "Where will the birds fly?",
+    "options": ["Cloud", "White", "Blue", "Air", "Water"],
+    "correct": 2,
+    "explanation": "Birds fly in the sky.\nAccording to the given code, 'sky' is called 'blue'.\nTherefore, birds will fly in 'Blue' (Option 3)."
+  },
+  {
+    "paragraph": "If 'rat' is called 'cat', 'cat' is called 'dog', 'dog' is called 'lion', 'lion' is called 'tiger'.",
+    "question": "Which of these drinks milk?",
+    "options": ["Rat", "Cat", "Dog", "Lion", "Tiger"],
+    "correct": 2,
+    "explanation": "A cat drinks milk.\nIn the given code, 'cat' is called 'dog'.\nTherefore, the animal that drinks milk is called 'Dog' (Option 3)."
+  },
+  {
+    "paragraph": "If 'January' is called 'May', 'May' is called 'December', 'December' is called 'April', 'April' is called 'June'.",
+    "question": "When does a person celebrate Christmas?",
+    "options": ["January", "May", "December", "June", "April"],
+    "correct": 4,
+    "explanation": "Christmas is celebrated in December.\nAccording to the code, 'December' is called 'April'.\nTherefore, Christmas is celebrated in 'April' (Option 5)."
+  },
+  {
+    "paragraph": "If 'eating' is called 'munching', 'munching' is called 'swallowing', 'swallowing' is called 'ingesting', 'ingesting' is called 'drinking'.",
+    "question": "What does a person do while having lunch?",
+    "options": ["Eating", "Munching", "Swallowing", "Ingesting", "Drinking"],
+    "correct": 1,
+    "explanation": "While having lunch, a person is normally eating.\nIn the given code, 'eating' is called 'munching'.\nTherefore, the person does 'Munching' (Option 2)."
+  },
+  {
+    "paragraph": "If 'RAILWAY' is coded as 'AILWAYR' in a certain language.",
+    "question": "How is 'STATION' be coded in that language?",
+    "options": ["NSTATIO", "TATOINS", "TATIONS", "NTSATIO", "None of the above"],
+    "correct": 2,
+    "explanation": "In 'RAILWAY' -> 'AILWAYR', the first letter 'R' is moved to the end while the rest shift one place left.\nApplying the same rule to 'STATION', moving 'S' to the end gives 'TATIONS' (Option 3)."
+  },
+  {
+    "paragraph": "If LIVED is DEVIL in a language.",
+    "question": "What is 4689 in that language?",
+    "options": ["9864", "8964", "4698", "6984", "None of these"],
+    "correct": 0,
+    "explanation": "The word 'LIVED' is reversed to get 'DEVIL'.\nReversing the digits of 4689 gives 9864 (Option 1)."
+  },
+  {
+    "paragraph": "PROPERTY is coded as QSPQFSUZ in a certain language.",
+    "question": "How is INFORMATION coded in that language?",
+    "options": ["JOGPSNBUJPO", "JOGPNSBUJPO", "JOPGSNBUJPO", "JOGPSNUBJPO", "JOGPSNBUJOP"],
+    "correct": 0,
+    "explanation": "Each letter of 'PROPERTY' is shifted +1 position forward in the alphabet (P->Q, R->S, O->P, etc.) to get 'QSPQFSUZ'.\nShifting each letter of 'INFORMATION' by +1 gives:\nI->J, N->O, F->G, O->P, R->S, M->N, A->B, T->U, I->J, O->P, N->O = 'JOGPSNBUJPO' (Option 1)."
+  },
+  {
+    "paragraph": "DREAM is coded as WIVZN and RING is coded as IRMT in a certain language.",
+    "question": "What is the code for PENCIL in this language?",
+    "options": ["AVMRBD", "LKDVMR", "GAVMRJ", "KVMXRO", "LTZVMR"],
+    "correct": 3,
+    "explanation": "The coding follows the reverse alphabet (opposite letter) rule:\nD<->W, R<->I, E<->V, A<->Z, M<->N.\nApplying the opposite letter rule to PENCIL:\nP->K, E->V, N->M, C->X, I->R, L->O = 'KVMXRO' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code SWAT is written as 8416 and TRON is written as 6925.",
+    "question": "How is WARN written in that code?",
+    "options": ["4915", "8195", "4195", "8159", "None of these"],
+    "correct": 2,
+    "explanation": "From SWAT = 8416: S=8, W=4, A=1, T=6.\nFrom TRON = 6925: T=6, R=9, O=2, N=5.\nTherefore, WARN = W(4) A(1) R(9) N(5) = '4195' (Option 3)."
+  },
+  {
+    "paragraph": "In a certain language, INTIMATE is coded as NSYNRFYJ.",
+    "question": "How is BRITANNIA coded in this language?",
+    "options": ["GWNYFSSNF", "KVNYFSSNF", "GWNYFTTMF", "GWNYESSNE", "HVNYGSSNG"],
+    "correct": 0,
+    "explanation": "Each letter in 'INTIMATE' is shifted +5 positions forward (I+5=N, N+5=S, T+5=Y, etc.).\nApplying +5 to BRITANNIA:\nB+5=G, R+5=W, I+5=N, T+5=Y, A+5=F, N+5=S, N+5=S, I+5=N, A+5=F = 'GWNYFSSNF' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code, SIKKIM is written as THLJJL.",
+    "question": "How is TRAINING written in that code?",
+    "options": ["SQBHOHOH", "UQBJOHHO", "UQBHOHOF", "UQBJOHOH", "None of these"],
+    "correct": 2,
+    "explanation": "The letters follow an alternating +1, -1 pattern:\nS(+1)=T, I(-1)=H, K(+1)=L, K(-1)=J, I(+1)=J, M(-1)=L.\nApplying this to TRAINING:\nT(+1)=U, R(-1)=Q, A(+1)=B, I(-1)=H, N(+1)=O, I(-1)=H, N(+1)=O, G(-1)=F = 'UQBHOHOF' (Option 3)."
+  },
+  {
+    "paragraph": "In a certain language, CONSIDERATE is coded as EMPQKBGPCRG and ADVICE is coded as CBXGEC.",
+    "question": "How is GRACIOUS coded in this language?",
+    "options": ["IKPCMAWQ", "IPCAKMWQ", "IPCMAKWQ", "IPACMKQ", "IPCKAMWQ"],
+    "correct": 1,
+    "explanation": "The pattern alternates between +2 and -2 for consecutive letters:\nC(+2)=E, O(-2)=M, N(+2)=P, S(-2)=Q...\nApplying to GRACIOUS:\nG(+2)=I, R(-2)=P, A(+2)=C, C(-2)=A, I(+2)=K, O(-2)=M, U(+2)=W, S(-2)=Q = 'IPCAKMWQ' (Option 2)."
+  },
+  {
+    "paragraph": "In a certain language, ACE is written as 135 and FEED is written as 6554.",
+    "question": "How is HIDE written in this language?",
+    "options": ["7945", "7865", "7845", "8945", "8965"],
+    "correct": 3,
+    "explanation": "Each letter is represented by its alphabetical position:\nA=1, C=3, E=5; F=6, E=5, E=5, D=4.\nFor HIDE: H=8, I=9, D=4, E=5 = '8945' (Option 4)."
+  },
+  {
+    "paragraph": "If in a certain language, CALCUTTA is coded as GEPGYXXE.",
+    "question": "Which word would be coded as FSQFCE in that language?",
+    "options": ["BOMBYA", "BOMYAB", "BOMBAY", "BOBAMY", "None of these"],
+    "correct": 0,
+    "explanation": "Each letter of 'CALCUTTA' is shifted +4 positions (C+4=G, A+4=E, etc.).\nTo decode 'FSQFCE', shift each letter -4 positions backward:\nF-4=B, S-4=O, Q-4=M, F-4=B, C-4=Y, E-4=A = 'BOMBYA' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code, KING is written as 119147.",
+    "question": "How will be QUEEN written in that same code?",
+    "options": ["17205513", "17215514", "16215514", "17215513", "18205514"],
+    "correct": 1,
+    "explanation": "Each letter is replaced by its alphabetical position:\nK=11, I=9, N=14, G=7 -> 119147.\nFor QUEEN: Q=17, U=21, E=5, E=5, N=14 -> '17215514' (Option 2)."
+  },
+  {
+    "paragraph": "If 'cricket' is coded as 'dqjbidu' in a certain code.",
+    "question": "How is 'tennis' coded in this code?",
+    "options": ["ufmoht", "ufoojt", "udoojr", "uodmjr", "udomjr"],
+    "correct": 4,
+    "explanation": "The letters follow an alternating +1, -1 shift pattern:\nt(+1)=u, e(-1)=d, n(+1)=o, n(-1)=m, i(+1)=j, s(-1)=r.\nThus, 'tennis' is coded as 'udomjr' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain language, SPACE is coded as 96541 and CASELET is coded as 4591713.",
+    "question": "How is PLATE coded in the same language?",
+    "options": ["76513", "56731", "67531", "76531", "67513"],
+    "correct": 2,
+    "explanation": "From SPACE = 96541: S=9, P=6, A=5, C=4, E=1.\nFrom CASELET = 4591713: C=4, A=5, S=9, E=1, L=7, E=1, T=3.\nTherefore, PLATE = P(6) L(7) A(5) T(3) E(1) = '67531' (Option 3)."
+  },
+  {
+    "paragraph": "In a certain language, STANDARDISATION is coded as 168 and GLOBALISATION is coded as 136.",
+    "question": "How is DISCIPLINE coded in that language?",
+    "options": ["92", "104", "98", "108", "None of the above"],
+    "correct": 4,
+    "explanation": "The code is the sum of the alphabetical positions of all letters in the word.\nSTANDARDISATION: S(19)+T(20)+A(1)+N(14)+D(4)+A(1)+R(18)+D(4)+I(9)+S(19)+A(1)+T(20)+I(9)+O(15)+N(14) = 168.\nGLOBALISATION: G(7)+L(12)+O(15)+B(2)+A(1)+L(12)+I(9)+S(19)+A(1)+T(20)+I(9)+O(15)+N(14) = 136.\nDISCIPLINE: D(4)+I(9)+S(19)+C(3)+I(9)+P(16)+L(12)+I(9)+N(14)+E(5) = 100.\nSince 100 is not listed in options (1)-(4), the answer is 'None of the above' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code, a letter at an even place in the alphabet is coded as 3 and a letter at an odd place is coded as 5.",
+    "question": "How is MAJORITY coded in this code?",
+    "options": ["55355335", "53553535", "55535355", "55353535", "55335355"],
+    "correct": 3,
+    "explanation": "Odd positions = 5, Even positions = 3:\nM(13, odd)=5\nA(1, odd)=5\nJ(10, even)=3\nO(15, odd)=5\nR(18, even)=3\nI(9, odd)=5\nT(20, even)=3\nY(25, odd)=5\nCombining these gives '55353535' (Option 4)."
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "paragraph": "In a certain code language:\n1. 'The quick brown fox jumps over dog' is coded as 'jmp qk br ovr fxo te dg'\n2. 'The dog is as quick as fox in running' is coded as 'rp br no zl dg rtgs qk ovr'\n3. 'My dog is brown in color and jumps over food' is coded as 'me rp jmp le fxo te fdd zl qk lrc'.",
+    "question": "What is the code for 'dog' in this language?",
+    "options": ["te", "dg", "dg or br", "jmp or dg", "None of the above"],
+    "correct": 4,
+    "explanation": "Comparing statements (1), (2), and (3), the word 'dog' is common to all three sentences.\nThe code 'qk' is the only code common to all three coded sentences.\nHence, dog = qk.\nSince 'qk' is not listed in options (1)–(4), the answer is None of the above (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'The quick brown fox jumps over dog' is coded as 'jmp qk br ovr fxo te dg'\n2. 'The dog is as quick as fox in running' is coded as 'rp br no zl dg rtgs qk ovr'\n3. 'My dog is brown in color and jumps over food' is coded as 'me rp jmp le fxo te fdd zl qk lrc'.",
+    "question": "What is the code for 'brown' in this language?",
+    "options": ["me", "jmp", "te", "fxo", "Cannot be determined"],
+    "correct": 4,
+    "explanation": "'Brown', 'jumps', and 'over' are common to statements (1) and (3).\nSimilarly, 'jmp', 'te', and 'fxo' are common to statements (1) and (3).\nHence, brown = jmp or te or fxo, so the exact code cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'The quick brown fox jumps over dog' is coded as 'jmp qk br ovr fxo te dg'\n2. 'The dog is as quick as fox in running' is coded as 'rp br no zl dg rtgs qk ovr'\n3. 'My dog is brown in color and jumps over food' is coded as 'me rp jmp le fxo te fdd zl qk lrc'.",
+    "question": "If the code for 'the' is 'dg', what will be the code for 'quick'?",
+    "options": ["jmp", "br or ovr", "ovr or jmp", "fxo", "te"],
+    "correct": 1,
+    "explanation": "'The', 'quick', 'fox', and 'dog' are common to statements (1) and (2).\n'qk', 'br', 'ovr', and 'dg' are common to statements (1) and (2).\nSince dog = qk and the = dg, the remaining two words 'quick' and 'fox' correspond to 'br' and 'ovr'.\nHence, quick = br or ovr (Option 2)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'The quick brown fox jumps over dog' is coded as 'jmp qk br ovr fxo te dg'\n2. 'The dog is as quick as fox in running' is coded as 'rp br no zl dg rtgs qk ovr'\n3. 'My dog is brown in color and jumps over food' is coded as 'me rp jmp le fxo te fdd zl qk lrc'.",
+    "question": "If 'no' is the code for 'as', then 'rtgs' is the code for which word?",
+    "options": ["Fox", "Jump", "Running", "The", "Cannot be determined"],
+    "correct": 2,
+    "explanation": "'As' and 'running' are present only in statement (2).\nSimilarly, 'no' and 'rtgs' are present only in statement (2).\nSince no = as, the remaining unique code 'rtgs' corresponds to 'running' (Option 3)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'The quick brown fox jumps over dog' is coded as 'jmp qk br ovr fxo te dg'\n2. 'The dog is as quick as fox in running' is coded as 'rp br no zl dg rtgs qk ovr'\n3. 'My dog is brown in color and jumps over food' is coded as 'me rp jmp le fxo te fdd zl qk lrc'.",
+    "question": "'Jmp' corresponds to which word?",
+    "options": ["jumps", "over", "brown", "jumps or over", "jumps or brown or over."],
+    "correct": 4,
+    "explanation": "From statements (1) and (3), 'brown', 'jumps', and 'over' correspond to the codes 'jmp', 'te', and 'fxo'.\nHence, 'jmp' corresponds to jumps or brown or over (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pat ka ti ma' is the code for 'ram is an engineer'.\n2. 'ka na ja si' is the code for 'all engineer solve mathematics'.\n3. 'ho sa sun' is the code for 'shyam likes coding'.\n4. 'pat ja sip ho la' is the code for 'ram likes to solve problems'.",
+    "question": "What is the code for 'coding'?",
+    "options": ["sa", "sun", "ho", "Either sa or sun", "Either sa or ho"],
+    "correct": 3,
+    "explanation": "From (3) and (4), 'likes' = 'ho'.\nThe words 'shyam' and 'coding' are present only in (3), and the codes 'sa' and 'sun' are present only in (3).\nHence, 'coding' = 'sa' or 'sun' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pat ka ti ma' is the code for 'ram is an engineer'.\n2. 'ka na ja si' is the code for 'all engineer solve mathematics'.\n3. 'ho sa sun' is the code for 'shyam likes coding'.\n4. 'pat ja sip ho la' is the code for 'ram likes to solve problems'.",
+    "question": "The code 'ka' stands for which word?",
+    "options": ["All", "Engineer", "Solve", "Either All or Solve", "Either Engineer or Is"],
+    "correct": 1,
+    "explanation": "From statements (1) and (2), the common word is 'engineer' and the common code is 'ka'.\nHence, 'ka' = engineer (Option 2)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pat ka ti ma' is the code for 'ram is an engineer'.\n2. 'ka na ja si' is the code for 'all engineer solve mathematics'.\n3. 'ho sa sun' is the code for 'shyam likes coding'.\n4. 'pat ja sip ho la' is the code for 'ram likes to solve problems'.",
+    "question": "The code 'ja na pat zi' can stand for which sentence?",
+    "options": ["shyam can solve mathematics", "ram can solve mathematics", "ram can likes all", "None of the above", "Cannot be determined"],
+    "correct": 1,
+    "explanation": "From (1) and (4): 'pat' = 'ram', so Option 1 is eliminated.\nFrom (2) and (4): 'ja' = 'solve', so Option 3 is eliminated.\nFrom (2): 'na' = 'all' or 'mathematics', so Option 2 remains possible.\nSince 'zi' is not present in any original code, its corresponding word should also not be in the original sentences; thus 'zi' can correspond to 'can'.\nHence, Option 2 can correspond to the given code (Option 2)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pat ka ti ma' is the code for 'ram is an engineer'.\n2. 'ka na ja si' is the code for 'all engineer solve mathematics'.\n3. 'ho sa sun' is the code for 'shyam likes coding'.\n4. 'pat ja sip ho la' is the code for 'ram likes to solve problems'.",
+    "question": "How is 'all engineer can solve problems' written in this code language?",
+    "options": ["zi ja ho si sip", "ti la zi ho na", "pat zi ka ma sip", "zi ja ka si sip", "None of the above"],
+    "correct": 3,
+    "explanation": "From earlier steps: 'ka' = engineer and 'ja' = solve, eliminating options 1, 2, and 3.\nFrom (2): all = 'na' or 'si'.\nFrom (4): problems = 'sip' or 'la'.\nSince 'can' is a new word, its code must be a new code ('zi').\nThus, 'all engineer can solve problems' = 'zi ja ka si sip' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pat ka ti ma' is the code for 'ram is an engineer'.\n2. 'ka na ja si' is the code for 'all engineer solve mathematics'.\n3. 'ho sa sun' is the code for 'shyam likes coding'.\n4. 'pat ja sip ho la' is the code for 'ram likes to solve problems'.",
+    "question": "If 'problems coding is tough' is coded as 'sip ma sun di', how is 'tough' coded?",
+    "options": ["sip", "ma", "di", "Either sip or di", "Cannot be determined"],
+    "correct": 2,
+    "explanation": "From earlier steps, problems = sip or la, and here it is 'sip'.\nCoding = sa or sun, and here it is 'sun'.\nFrom (1): is = ti or ma, and here it is 'ma'.\nHence, the remaining code 'tough' = 'di' (Option 3)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Every measure to curb corruption' is coded as 'cod qfb mla lvk'\n2. 'Corruption is nation major problem' is coded as 'pul xac kte milk cod'\n3. 'Each and every nation participate' is coded as 'kte xmil fox jpg xac eff'\n4. 'Major agenda is to participate' is coded as 'xac hik milk lvk fox'.",
+    "question": "How is 'measure' coded in this language?",
+    "options": ["cod", "qfb", "mla", "either cod or qfb", "either qfb or mla"],
+    "correct": 4,
+    "explanation": "'Measure' and 'curb' are present only in (1).\nSimilarly, 'qfb' and 'mla' are present only in (1).\nHence, measure = qfb or mla (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Every measure to curb corruption' is coded as 'cod qfb mla lvk'\n2. 'Corruption is nation major problem' is coded as 'pul xac kte milk cod'\n3. 'Each and every nation participate' is coded as 'kte xmil fox jpg xac eff'\n4. 'Major agenda is to participate' is coded as 'xac hik milk lvk fox'.",
+    "question": "What does the code 'xmil' stand for?",
+    "options": ["each", "nation", "and", "Either each or and", "Either and or participate"],
+    "correct": 3,
+    "explanation": "'xmil' and 'jpg' are present only in (3).\nSimilarly, 'each' and 'and' are present only in (3).\nHence, 'xmil' = each or and (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Every measure to curb corruption' is coded as 'cod qfb mla lvk'\n2. 'Corruption is nation major problem' is coded as 'pul xac kte milk cod'\n3. 'Each and every nation participate' is coded as 'kte xmil fox jpg xac eff'\n4. 'Major agenda is to participate' is coded as 'xac hik milk lvk fox'.",
+    "question": "'mla jpg cod' can be the code for which of the following sentences?",
+    "options": ["each measure corruption", "measure and corruption", "corruption curb each", "each curb corruption", "All of the above"],
+    "correct": 4,
+    "explanation": "From (1) and (2): 'cod' = corruption.\n'mla' is present only in (1), just like 'measure' and 'curb'; hence mla = measure or curb.\n'jpg' is present only in (3), just like 'each' and 'and'; hence jpg = each or and.\nTherefore, all the given sentences can be validly represented by 'mla jpg cod' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Every measure to curb corruption' is coded as 'cod qfb mla lvk'\n2. 'Corruption is nation major problem' is coded as 'pul xac kte milk cod'\n3. 'Each and every nation participate' is coded as 'kte xmil fox jpg xac eff'\n4. 'Major agenda is to participate' is coded as 'xac hik milk lvk fox'.",
+    "question": "Which code definitely represents the sentence 'each major agenda'?",
+    "options": ["xml hik xac", "jpg xac hik", "xml lvk xac", "jpg hik eff", "None of the above"],
+    "correct": 4,
+    "explanation": "Each = xml or jpg.\nFrom (2), (3), and (4): major = xac, eliminating Option 4.\n'Agenda' is present only in (4), and 'hik' is present only in (4); hence agenda = hik.\nBoth Options 1 and 2 are valid representations, so none of the codes is a definite representation (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Every measure to curb corruption' is coded as 'cod qfb mla lvk'\n2. 'Corruption is nation major problem' is coded as 'pul xac kte milk cod'\n3. 'Each and every nation participate' is coded as 'kte xmil fox jpg xac eff'\n4. 'Major agenda is to participate' is coded as 'xac hik milk lvk fox'.",
+    "question": "If in the given code language, 'India's corruption major agenda is to curb corruption' is coded as 'milk mla xac eeg cod hik lvk cod', then what is the code for 'India's'?",
+    "options": ["lvk", "xac", "milk", "Cannot be determined", "None of the above"],
+    "correct": 4,
+    "explanation": "'India's' is not present in any of the original sentences.\nSimilarly, 'eeg' is not present in any of the given codes.\nHence, India's = eeg, which is not listed in options (1)–(4). Thus, None of the above (Option 5)."
+  },
+  {
+    "paragraph": "In certain code language:\n1. 'Denomination 500 and 1000 banned' is coded as '777 152 568 943 326'\n2. 'India scored 500 runs' is coded as '032 500 943 792'\n3. 'It is banned only in India' is coded as '453 613 500 823 568 333'\n4. 'only problem is denomination' is coded as '823 349 613 152'\n5. 'In India population increase' is coded as '333 500 123 648'.",
+    "question": "In the given language, 453 stands for which word?",
+    "options": ["only", "is", "banned", "Cannot be determine", "None of the above"],
+    "correct": 4,
+    "explanation": "'453' is present only in statement (3).\nSimilarly, the word 'it' is present only in statement (3).\nHence, 453 = it, which is not in options (1)–(4). Therefore, None of the above (Option 5)."
+  },
+  {
+    "paragraph": "In certain code language:\n1. 'Denomination 500 and 1000 banned' is coded as '777 152 568 943 326'\n2. 'India scored 500 runs' is coded as '032 500 943 792'\n3. 'It is banned only in India' is coded as '453 613 500 823 568 333'\n4. 'only problem is denomination' is coded as '823 349 613 152'\n5. 'In India population increase' is coded as '333 500 123 648'.",
+    "question": "How is '1000' coded in this language?",
+    "options": ["777", "326", "777 or 152", "777 or 326", "None of the above"],
+    "correct": 3,
+    "explanation": "'1000' and 'banned' are present only in statement (1).\nSimilarly, '777' and '326' are present only in statement (1).\nHence, '1000' = 777 or 326 (Option 4)."
+  },
+  {
+    "paragraph": "In certain code language:\n1. 'Denomination 500 and 1000 banned' is coded as '777 152 568 943 326'\n2. 'India scored 500 runs' is coded as '032 500 943 792'\n3. 'It is banned only in India' is coded as '453 613 500 823 568 333'\n4. 'only problem is denomination' is coded as '823 349 613 152'\n5. 'In India population increase' is coded as '333 500 123 648'.",
+    "question": "In this language, if 'India and nation only' is coded as '613 500 777 298' and 'Loyalty towards India banned' is coded as '568 199 303 500', how is 'nation loyalty' coded?",
+    "options": ["298 199", "298 303", "199 303", "298 199 or 199 303", "Data inadequate"],
+    "correct": 3,
+    "explanation": "'Nation' is the new word in the first sentence and '298' is the new code, so nation = 298 (eliminating Option 3).\n'Loyalty' and 'towards' are new words in the second sentence, while '199' and '303' are the new codes; hence loyalty = 199 or 303.\nTherefore, nation loyalty = 298 199 or 199 303 (Option 4)."
+  },
+  {
+    "paragraph": "In certain code language:\n1. 'Denomination 500 and 1000 banned' is coded as '777 152 568 943 326'\n2. 'India scored 500 runs' is coded as '032 500 943 792'\n3. 'It is banned only in India' is coded as '453 613 500 823 568 333'\n4. 'only problem is denomination' is coded as '823 349 613 152'\n5. 'In India population increase' is coded as '333 500 123 648'.",
+    "question": "Which of the following set of codes could represent 'and scored is zero'?",
+    "options": ["777 032 613 000", "792 326 510 823", "823 099 792 326", "101 613 792 777", "All of the above"],
+    "correct": 4,
+    "explanation": "'And' and '1000' are present only in (1), just like '777' and '326'; hence and = 777 or 326.\n'Scored' and 'runs' are present only in (2), just like '032' and '792'; hence scored = 032 or 792.\nFrom (3) and (4): is = 613 or 823.\n'Zero' is a new word, so its code must also be a new number not present in the original codes. All four options satisfy these conditions (Option 5)."
+  },
+  {
+    "paragraph": "In certain code language:\n1. 'Denomination 500 and 1000 banned' is coded as '777 152 568 943 326'\n2. 'India scored 500 runs' is coded as '032 500 943 792'\n3. 'It is banned only in India' is coded as '453 613 500 823 568 333'\n4. 'only problem is denomination' is coded as '823 349 613 152'\n5. 'In India population increase' is coded as '333 500 123 648'.",
+    "question": "If 'ubhana is India's next problem' is coded as '112 613 501 349 399' what is the code for 'India'?",
+    "options": ["399", "112", "501", "399 or 501", "None of the above"],
+    "correct": 4,
+    "explanation": "'India' is not present in this new sentence at all.\nHence, none of the codes in the options corresponds to India. Therefore, None of the above (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'She did not come today' means 'dh tik kon zin tmp'\n2. 'There that new path' means 'yon fi ah tol'\n3. 'Today is new day' means 'tik joc ah tam'\n4. 'Not the people were there' means 'yon gik dh min vog'\n5. 'Did she read the book' means 'kon nop zin min eh'\n6. 'That is nice book' means 'tam da nop fi'.",
+    "question": "How is 'there come people' coded in this language?",
+    "options": ["dh tmp yon", "yon tmp gik", "tmp min yon", "yon vog tmp", "Cannot be determined"],
+    "correct": 4,
+    "explanation": "From (2) and (4): there = yon.\n'Come' is present only in (1), and 'tmp' is present only in (1); hence come = tmp.\n'Were' and 'people' are present only in (4), and 'gik' and 'vog' are present only in (4); hence people = gik or vog.\nBoth Options 2 and 4 are possible, so the exact code cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'She did not come today' means 'dh tik kon zin tmp'\n2. 'There that new path' means 'yon fi ah tol'\n3. 'Today is new day' means 'tik joc ah tam'\n4. 'Not the people were there' means 'yon gik dh min vog'\n5. 'Did she read the book' means 'kon nop zin min eh'\n6. 'That is nice book' means 'tam da nop fi'.",
+    "question": "Which of the following sentences is represented by 'zin jh tam dik'?",
+    "options": ["she is story should", "is read the nice", "did then is though", "Either 1 or 3", "Either 2 or 3"],
+    "correct": 3,
+    "explanation": "From (1) and (5): zin = did or she, eliminating Option 2.\nFrom (3) and (6): tam = is.\n'jh' and 'dik' are not present in any given codes, so the corresponding words must also be new words not present in the original sentences.\nBoth Options 1 and 3 satisfy this condition (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'She did not come today' means 'dh tik kon zin tmp'\n2. 'There that new path' means 'yon fi ah tol'\n3. 'Today is new day' means 'tik joc ah tam'\n4. 'Not the people were there' means 'yon gik dh min vog'\n5. 'Did she read the book' means 'kon nop zin min eh'\n6. 'That is nice book' means 'tam da nop fi'.",
+    "question": "What is the code for 'day path' in the given code language?",
+    "options": ["tol tik", "joc fi", "joc tol", "Either 1 or 3", "Either 2 or 3"],
+    "correct": 2,
+    "explanation": "'Day' is present only in (3), and 'joc' is present only in (3); hence day = joc, eliminating options 1 and 4.\nFrom (2): path = tol.\nHence, day path = joc tol (Option 3)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'She did not come today' means 'dh tik kon zin tmp'\n2. 'There that new path' means 'yon fi ah tol'\n3. 'Today is new day' means 'tik joc ah tam'\n4. 'Not the people were there' means 'yon gik dh min vog'\n5. 'Did she read the book' means 'kon nop zin min eh'\n6. 'That is nice book' means 'tam da nop fi'.",
+    "question": "'nop tek ah fi' is the code for which sentence?",
+    "options": ["book that know new", "that book people", "that were new day", "path come there that", "None of the above"],
+    "correct": 0,
+    "explanation": "From (5) and (6): nop = book, eliminating Options 3 and 4.\nFrom (2) and (3): ah = new, eliminating Option 5.\nFrom (2) and (6): fi = that.\n'tek' is not present in the original codes, whereas 'people' is present in the original sentences, eliminating Option 2.\n'Know' is not present in the original sentences, so it can correspond to 'tek'.\nThus, 'nop tek ah fi' represents 'book that know new' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'She did not come today' means 'dh tik kon zin tmp'\n2. 'There that new path' means 'yon fi ah tol'\n3. 'Today is new day' means 'tik joc ah tam'\n4. 'Not the people were there' means 'yon gik dh min vog'\n5. 'Did she read the book' means 'kon nop zin min eh'\n6. 'That is nice book' means 'tam da nop fi'.",
+    "question": "What is the code for 'nice which today are' in the given language?",
+    "options": ["tik eh joc min", "da gik pit tik", "na tik da zek", "nop tam da cik", "tik vik kon zin"],
+    "correct": 2,
+    "explanation": "From (6): nice = da, eliminating Options 1 and 5.\nFrom (1) and (3): today = tik, eliminating Option 4.\n'Which' and 'are' are not present in the original sentences, so their codes must also be new codes not present in the original set.\n'gik' is present in the original codes, eliminating Option 2.\nHence, Option 3 ('na tik da zek') is correct."
+  }
+]

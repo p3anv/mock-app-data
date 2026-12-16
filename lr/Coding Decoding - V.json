@@ -1,0 +1,177 @@
+[
+  {
+    "paragraph": "In a certain code language:\n1. 'ra fr gi' is coded as 'monday is holiday'.\n2. 'fr eo at wd' is coded as 'monday comes before tuesday'.\n3. 'gi at wd' is coded as 'holiday before tuesday'.\n4. 'aj eo at ha' is coded as 'raju comes before shyam'.",
+    "question": "What is the code for 'raju'?",
+    "options": ["aj", "ha", "eo", "aj or eo", "aj or ha"],
+    "correct": 4,
+    "explanation": "From (2), (3) and (4): 'before' = 'at'.\nFrom (2) and (4): 'comes' = 'eo'.\n'Raju' and 'shyam' are present only in (4). Similarly, 'aj' or 'ha' are present only in (4).\nHence, 'raju' = 'aj' or 'ha' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'ra fr gi' is coded as 'monday is holiday'.\n2. 'fr eo at wd' is coded as 'monday comes before tuesday'.\n3. 'gi at wd' is coded as 'holiday before tuesday'.\n4. 'aj eo at ha' is coded as 'raju comes before shyam'.",
+    "question": "What can be the code for 'raju comes after it'?",
+    "options": ["aj eo fi ta", "ha fa ti eo", "ju fa ta fr", "either 1 or 2", "None of the above"],
+    "correct": 3,
+    "explanation": "From Q101: 'raju' = 'aj' or 'ha' and 'comes' = 'eo'.\nOption (3) does not contain 'aj', 'ha', or 'eo', so it is eliminated.\n'After' and 'it' are new words not present in (1)–(4), so their codes cannot be present in the original codes. Both 'fi ta' (Option 1) and 'fa ti' (Option 2) satisfy this condition.\nHence, the correct code is in either Option 1 or Option 2 (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'ra fr gi' is coded as 'monday is holiday'.\n2. 'fr eo at wd' is coded as 'monday comes before tuesday'.\n3. 'gi at wd' is coded as 'holiday before tuesday'.\n4. 'aj eo at ha' is coded as 'raju comes before shyam'.",
+    "question": "Which word is coded as 'ha'?",
+    "options": ["raju", "shyam", "comes", "Either raju or shyam", "Either raju or comes"],
+    "correct": 3,
+    "explanation": "From statement (4), 'aj' and 'ha' correspond to 'raju' and 'shyam' in no specific order.\nHence, 'ha' = either raju or shyam (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'ra fr gi' is coded as 'monday is holiday'.\n2. 'fr eo at wd' is coded as 'monday comes before tuesday'.\n3. 'gi at wd' is coded as 'holiday before tuesday'.\n4. 'aj eo at ha' is coded as 'raju comes before shyam'.",
+    "question": "If 'raju was enjoying vacation' is coded as 'fa pi ha zu', what can be the code for 'vacation'?",
+    "options": ["either pi or zu", "either pi or fa", "pi", "fa", "None of the above"],
+    "correct": 4,
+    "explanation": "From (4), 'raju' = 'aj' or 'ha'. In the given code, 'raju' = 'ha'.\nNone of the other words in this sentence are present in the original set of sentences.\nHence, 'vacation' can be coded as any of the remaining three codes: 'fa', 'pi' or 'zu'.\nSince none of options (1)–(4) lists all three possibilities, the answer is None of the above (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'ra fr gi' is coded as 'monday is holiday'.\n2. 'fr eo at wd' is coded as 'monday comes before tuesday'.\n3. 'gi at wd' is coded as 'holiday before tuesday'.\n4. 'aj eo at ha' is coded as 'raju comes before shyam'.",
+    "question": "Which sentence does 'ha fr wd eo' represent?",
+    "options": ["raju monday comes Tuesday", "raju before holiday Monday", "shyam comes tuesday Monday", "shyam holiday before Tuesday", "Cannot be determine"],
+    "correct": 4,
+    "explanation": "'ha' = 'raju' or 'shyam' and 'eo' = 'comes'. Hence, options 2 and 4 are eliminated (no 'comes').\nFrom (2) and (3): 'wd' = 'tuesday'.\nFrom (1) and (2): 'fr' = 'monday'.\nBoth options (1) and (3) are valid representations. Hence, the exact representation cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'rahane emerge with new credit' is written as 'lbs xlm pkb clk kpb'.\n2. 'credit with surety gives confidence' is written as 'xlm lbs lnv del dmb'.\n3. 'new faith in rahane' is written as 'kxy bmd pkb kpb'.\n4. 'confidence with faith is necessary' is written as 'qts fvm xlm bmd dmb'.",
+    "question": "What is the code for 'rahane confidence' in the given code language?",
+    "options": ["pkb dmb", "dmb kpb", "pkb bmd", "kpb pk", "Cannot be determined"],
+    "correct": 4,
+    "explanation": "From (1), (2) and (4): 'with' = 'xlm'.\nFrom (2) and (4): 'confidence' = 'dmb', eliminating options 3 and 4.\nFrom (1) and (3): 'rahane' = 'kpb' or 'pkb'.\nHence, options 1 and 2 are both valid codes for the given sentence, so the exact code cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'rahane emerge with new credit' is written as 'lbs xlm pkb clk kpb'.\n2. 'credit with surety gives confidence' is written as 'xlm lbs lnv del dmb'.\n3. 'new faith in rahane' is written as 'kxy bmd pkb kpb'.\n4. 'confidence with faith is necessary' is written as 'qts fvm xlm bmd dmb'.",
+    "question": "What is the code for 'surety'?",
+    "options": ["del", "xlm", "lbs", "del or lnv", "del or xlm"],
+    "correct": 3,
+    "explanation": "'Surety' is present only in statement (2). Similarly, 'lnv' or 'del' is present only in (2).\nHence, 'surety' = 'lnv' or 'del' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'rahane emerge with new credit' is written as 'lbs xlm pkb clk kpb'.\n2. 'credit with surety gives confidence' is written as 'xlm lbs lnv del dmb'.\n3. 'new faith in rahane' is written as 'kxy bmd pkb kpb'.\n4. 'confidence with faith is necessary' is written as 'qts fvm xlm bmd dmb'.",
+    "question": "What word is coded as qts in this language?",
+    "options": ["is", "necessary", "faith", "faith or necessary", "is or necessary"],
+    "correct": 4,
+    "explanation": "'Qts' is present only in statement (4). 'Is' and 'necessary' are present only in (4).\nHence, 'qts' = 'is' or 'necessary' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'rahane emerge with new credit' is written as 'lbs xlm pkb clk kpb'.\n2. 'credit with surety gives confidence' is written as 'xlm lbs lnv del dmb'.\n3. 'new faith in rahane' is written as 'kxy bmd pkb kpb'.\n4. 'confidence with faith is necessary' is written as 'qts fvm xlm bmd dmb'.",
+    "question": "What is the code for credit in the given code language?",
+    "options": ["bmd", "del", "dmb", "lnv", "lbs"],
+    "correct": 4,
+    "explanation": "From Q106, 'with' = 'xlm'.\nFrom statements (1) and (2), the common word 'credit' corresponds to the common code 'lbs'.\nHence, 'credit' = 'lbs' (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'rahane emerge with new credit' is written as 'lbs xlm pkb clk kpb'.\n2. 'credit with surety gives confidence' is written as 'xlm lbs lnv del dmb'.\n3. 'new faith in rahane' is written as 'kxy bmd pkb kpb'.\n4. 'confidence with faith is necessary' is written as 'qts fvm xlm bmd dmb'.",
+    "question": "'clk kxy xlm' is the code for which of the following sentences?",
+    "options": ["with new faith", "in emerge new", "with in rahane", "emerge with in", "None of the above"],
+    "correct": 3,
+    "explanation": "From earlier solutions: 'with' = 'xlm' (eliminating option 2).\nFrom (3): 'in' = 'kxy' (eliminating option 1).\nFrom (1): 'emerge' = 'clk'.\nHence, 'clk kxy xlm' represents 'emerge with in' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Honest person earns money' means '71 53 32 24'.\n2. 'Time is money' means '53 47 16'.\n3. 'Approach person learn is study' means '16 71 18 23 45'.\n4. 'Every student deserve time' means '47 33 92 64'.",
+    "question": "What is the code for 'time' in the given code language?",
+    "options": ["47", "33", "53", "16", "Cannot bet determined"],
+    "correct": 0,
+    "explanation": "From statements (2) and (4), the common word is 'time' and the common code is '47'.\nHence, 'time' = 47 (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Honest person earns money' means '71 53 32 24'.\n2. 'Time is money' means '53 47 16'.\n3. 'Approach person learn is study' means '16 71 18 23 45'.\n4. 'Every student deserve time' means '47 33 92 64'.",
+    "question": "How is 'is' coded in this language?",
+    "options": ["53", "47", "16", "47 or 16", "53 or 47"],
+    "correct": 2,
+    "explanation": "From Q111, 'time' = 47.\nFrom (1) and (2), 'money' = 53.\nHence, from (2) '53 47 16', the remaining code 'is' = 16 (Option 3)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Honest person earns money' means '71 53 32 24'.\n2. 'Time is money' means '53 47 16'.\n3. 'Approach person learn is study' means '16 71 18 23 45'.\n4. 'Every student deserve time' means '47 33 92 64'.",
+    "question": "'32' is the code for which word?",
+    "options": ["honest", "person", "earns", "money", "Cannot be determined"],
+    "correct": 4,
+    "explanation": "Since 'money' = 53, option 4 is eliminated.\nFrom (1) and (3), 'person' = 71.\nHence, 32 = 'honest' or 'earns', so the exact word cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Honest person earns money' means '71 53 32 24'.\n2. 'Time is money' means '53 47 16'.\n3. 'Approach person learn is study' means '16 71 18 23 45'.\n4. 'Every student deserve time' means '47 33 92 64'.",
+    "question": "What is the sum of codes of 'honest' and 'person'.",
+    "options": ["95", "103", "124", "118", "Cannot be determined"],
+    "correct": 4,
+    "explanation": "'Honest' = 32 or 24 and 'person' = 71.\nHence, the sum is 71 + 32 = 103 or 71 + 24 = 95.\nSince both 95 and 103 are possible, the exact sum cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'Honest person earns money' means '71 53 32 24'.\n2. 'Time is money' means '53 47 16'.\n3. 'Approach person learn is study' means '16 71 18 23 45'.\n4. 'Every student deserve time' means '47 33 92 64'.",
+    "question": "For how many words can the exact code be found?",
+    "options": ["7", "9", "3", "5", "None of the above"],
+    "correct": 4,
+    "explanation": "The exact code can be found for 4 words only: money (53), is (16), person (71), and time (47).\nSince 4 is not in options (1)–(4), the answer is None of the above (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'all girls dont study maths' means 'sa de lk ta tin'.\n2. 'Some girls study well' means 'lk sa kak cin'.\n3. 'Few also like coffee' means 'gag ra za le'.\n4. 'All who study well like coffee' means 'tin ze lk kak le ra'.\n5. 'coffee helps girls study' means 'ra lk zin sa'.\n6. 'no child sings well' means 'din la kak na'.",
+    "question": "What is the code for 'who' in this language?",
+    "options": ["kak", "le", "lk", "ze", "tin"],
+    "correct": 3,
+    "explanation": "'Who' and 'ze' are present only in statement (4).\nHence, 'who' = 'ze' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'all girls dont study maths' means 'sa de lk ta tin'.\n2. 'Some girls study well' means 'lk sa kak cin'.\n3. 'Few also like coffee' means 'gag ra za le'.\n4. 'All who study well like coffee' means 'tin ze lk kak le ra'.\n5. 'coffee helps girls study' means 'ra lk zin sa'.\n6. 'no child sings well' means 'din la kak na'.",
+    "question": "What is the code for 'also' in this language?",
+    "options": ["le or ra", "za or le", "gag or za", "ra or gag", "le or gag"],
+    "correct": 2,
+    "explanation": "From (3), (4) and (5): 'coffee' = 'ra'.\nFrom (3) and (4): 'like' = 'le'.\n'Few' and 'also' are present only in (3), and 'gag' or 'za' are present only in (3).\nHence, 'also' = 'gag' or 'za' (Option 3)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'all girls dont study maths' means 'sa de lk ta tin'.\n2. 'Some girls study well' means 'lk sa kak cin'.\n3. 'Few also like coffee' means 'gag ra za le'.\n4. 'All who study well like coffee' means 'tin ze lk kak le ra'.\n5. 'coffee helps girls study' means 'ra lk zin sa'.\n6. 'no child sings well' means 'din la kak na'.",
+    "question": "Which sentence is represented by the code 'zin kak'?",
+    "options": ["helps well", "girls helps", "well study", "study coffee", "helps child"],
+    "correct": 0,
+    "explanation": "From (2), (4) and (6): 'well' = 'kak'. This eliminates options 2, 4 and 5.\n'Zin' and 'helps' are present only in (5).\nHence, 'zin kak' represents 'helps well' (Option 1)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'all girls dont study maths' means 'sa de lk ta tin'.\n2. 'Some girls study well' means 'lk sa kak cin'.\n3. 'Few also like coffee' means 'gag ra za le'.\n4. 'All who study well like coffee' means 'tin ze lk kak le ra'.\n5. 'coffee helps girls study' means 'ra lk zin sa'.\n6. 'no child sings well' means 'din la kak na'.",
+    "question": "What is the code for 'maths coffee' in this code language?",
+    "options": ["ta ra", "ra de", "zin sa", "ta le", "Cannot be determined"],
+    "correct": 4,
+    "explanation": "From earlier steps, 'coffee' = 'ra', eliminating options 3 and 4.\n'Dont' and 'maths' are present only in (1), and 'de' and 'ta' are the codes present only in (1).\nHence, 'maths' = 'de' or 'ta'. Therefore, both options 1 ('ta ra') and 2 ('ra de') are valid representations, so the exact code cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'all girls dont study maths' means 'sa de lk ta tin'.\n2. 'Some girls study well' means 'lk sa kak cin'.\n3. 'Few also like coffee' means 'gag ra za le'.\n4. 'All who study well like coffee' means 'tin ze lk kak le ra'.\n5. 'coffee helps girls study' means 'ra lk zin sa'.\n6. 'no child sings well' means 'din la kak na'.",
+    "question": "Which sentence may be represented by 'da lk tir ko'?",
+    "options": ["study than helps with", "study good days girls", "keep doing history study", "same might study like", "None of these"],
+    "correct": 2,
+    "explanation": "Apart from 'lk', the other three codes ('da', 'tir', 'ko') are not present in the original codes. Hence, the required sentence must have three new words.\nAlso, from (1), (2), (4) and (5), 'study' = 'lk'.\nOnly option (3) 'keep doing history study' satisfies both conditions (Option 3)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pollution affects society and environment' is coded as 'gkh ghk lmn stw pix'.\n2. 'role of environment affects human' is coded as 'swt lnm ghk ing stw'.\n3. 'man are societal animal' is coded as 'big mhc acb ign'.\n4. 'pollution with population danger to animal' is coded as 'gkh big mch elf xps tin'.",
+    "question": "What could be the code for 'population' in this language?",
+    "options": ["mch", "elf", "tin", "All of the above", "None of the above"],
+    "correct": 3,
+    "explanation": "'Population', 'with', 'danger', and 'to' are present only in (4), while 'mch', 'elf', 'xps', and 'tin' are present only in (4).\nHence, population/with/danger/to = mch or elf or xps or tin.\nThus, 'mch', 'elf', and 'tin' are all possible codes (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pollution affects society and environment' is coded as 'gkh ghk lmn stw pix'.\n2. 'role of environment affects human' is coded as 'swt lnm ghk ing stw'.\n3. 'man are societal animal' is coded as 'big mhc acb ign'.\n4. 'pollution with population danger to animal' is coded as 'gkh big mch elf xps tin'.",
+    "question": "In the given language, the code 'swt' represents ___?",
+    "options": ["affects", "role", "man", "environment", "Cannot be determine"],
+    "correct": 4,
+    "explanation": "'Swt' is present only in statement (2). Similarly, 'role', 'of', and 'human' are present only in (2).\nHence, 'swt' = role or of or human, so the exact word cannot be determined (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pollution affects society and environment' is coded as 'gkh ghk lmn stw pix'.\n2. 'role of environment affects human' is coded as 'swt lnm ghk ing stw'.\n3. 'man are societal animal' is coded as 'big mhc acb ign'.\n4. 'pollution with population danger to animal' is coded as 'gkh big mch elf xps tin'.",
+    "question": "In the given language, what is the code for 'environment affects animal and danger'?",
+    "options": ["big ghk tin stw mch", "ghk stw big elf xps", "mch ghk big xps stw", "elf ghk big tin stw", "None of the above"],
+    "correct": 4,
+    "explanation": "From (1) and (2): 'environment' and 'affects' = 'ghk' and 'stw' in no specific order.\nFrom (3) and (4): 'animal' = 'big'.\nFrom Q121: 'danger' = 'mch' or 'elf' or 'xps' or 'tin'.\nThe word 'and' does not appear in sentences 2, 3, or 4, so none of the options properly account for 'and' with the correct five words. Hence, None of the above (Option 5)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pollution affects society and environment' is coded as 'gkh ghk lmn stw pix'.\n2. 'role of environment affects human' is coded as 'swt lnm ghk ing stw'.\n3. 'man are societal animal' is coded as 'big mhc acb ign'.\n4. 'pollution with population danger to animal' is coded as 'gkh big mch elf xps tin'.",
+    "question": "What is the code for 'environment' in this language?",
+    "options": ["ghk", "stw", "big", "ghk or stw", "ghk or big"],
+    "correct": 3,
+    "explanation": "From statements (1) and (2), 'environment' and 'affects' correspond to 'ghk' and 'stw' in no specific order.\nHence, 'environment' = 'ghk' or 'stw' (Option 4)."
+  },
+  {
+    "paragraph": "In a certain code language:\n1. 'pollution affects society and environment' is coded as 'gkh ghk lmn stw pix'.\n2. 'role of environment affects human' is coded as 'swt lnm ghk ing stw'.\n3. 'man are societal animal' is coded as 'big mhc acb ign'.\n4. 'pollution with population danger to animal' is coded as 'gkh big mch elf xps tin'.",
+    "question": "What is the code for 'pollution' in this language?",
+    "options": ["gkh", "dlf", "ghk", "None of the above", "Cannot be determined"],
+    "correct": 0,
+    "explanation": "From statements (1) and (4), the common word is 'pollution' and the common code is 'gkh'.\nHence, 'pollution' = 'gkh' (Option 1)."
+  }
+]
