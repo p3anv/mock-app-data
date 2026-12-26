@@ -1,0 +1,226 @@
+[
+  {
+    "paragraph": "",
+    "question": "Which of the following is NOT a type of database key?",
+    "options": ["Primary key", "Foreign key", "Super key", "Hyper key", "Candidate key"],
+    "correct": 3,
+    "explanation": "Hyper key is not a standard database key type."
+  },
+  {
+    "paragraph": "",
+    "question": "A candidate key that is not chosen as the primary key is called:",
+    "options": ["Foreign key", "Alternate key", "Composite key", "Super key", "Secondary key"],
+    "correct": 1,
+    "explanation": "An alternate key is a candidate key not selected as the primary key."
+  },
+  {
+    "paragraph": "",
+    "question": "Which normal form eliminates transitive dependencies?",
+    "options": ["1NF", "2NF", "3NF", "BCNF", "4NF"],
+    "correct": 2,
+    "explanation": "Third Normal Form (3NF) eliminates transitive dependencies of non-prime attributes on candidate keys."
+  },
+  {
+    "paragraph": "",
+    "question": "In ER modeling, a relationship between two entity sets is called:",
+    "options": ["Unary", "Binary", "Ternary", "Quaternary", "Associative"],
+    "correct": 1,
+    "explanation": "A relationship involving two entity sets is a binary relationship."
+  },
+  {
+    "paragraph": "",
+    "question": "Which SQL command is used to remove all rows from a table without logging individual row deletions?",
+    "options": ["DELETE", "DROP", "TRUNCATE", "ALTER", "UPDATE"],
+    "correct": 2,
+    "explanation": "TRUNCATE removes all rows quickly while keeping the table structure."
+  },
+  {
+    "paragraph": "",
+    "question": "The ACID property that ensures once a transaction is committed, changes survive a system failure is:",
+    "options": ["Atomicity", "Consistency", "Isolation", "Durability", "Serializability"],
+    "correct": 3,
+    "explanation": "Durability guarantees committed transactions persist even after crashes."
+  },
+  {
+    "paragraph": "",
+    "question": "Which join returns all rows from the left table and matched rows from the right table?",
+    "options": ["INNER JOIN", "LEFT JOIN", "RIGHT JOIN", "FULL JOIN", "CROSS JOIN"],
+    "correct": 1,
+    "explanation": "LEFT JOIN preserves all rows from the left table."
+  },
+  {
+    "paragraph": "",
+    "question": "Which of the following is a DDL command?",
+    "options": ["INSERT", "UPDATE", "CREATE", "SELECT", "GRANT"],
+    "correct": 2,
+    "explanation": "CREATE is a Data Definition Language command."
+  },
+  {
+    "paragraph": "",
+    "question": "In normalization, a table is in 2NF if it is in 1NF and:",
+    "options": ["has no transitive dependencies", "has no partial dependencies", "is in BCNF", "has multivalued dependencies", "has no candidate keys"],
+    "correct": 1,
+    "explanation": "2NF requires no partial dependency of non-prime attributes on any candidate key."
+  },
+  {
+    "paragraph": "",
+    "question": "Which index structure is most commonly used for range queries?",
+    "options": ["Hash index", "B+ tree", "Bitmap index", "R-tree", "T-tree"],
+    "correct": 1,
+    "explanation": "B+ trees efficiently support range queries and ordered access."
+  },
+  {
+    "paragraph": "",
+    "question": "The SQL command used to give users permission to access database objects is:",
+    "options": ["COMMIT", "GRANT", "REVOKE", "ROLLBACK", "SAVEPOINT"],
+    "correct": 1,
+    "explanation": "GRANT assigns privileges to users or roles."
+  },
+  {
+    "paragraph": "",
+    "question": "Which normal form deals with multivalued dependencies?",
+    "options": ["2NF", "3NF", "BCNF", "4NF", "5NF"],
+    "correct": 3,
+    "explanation": "Fourth Normal Form (4NF) addresses multivalued dependencies."
+  },
+  {
+    "paragraph": "",
+    "question": "A weak entity set must be:",
+    "options": ["identified using a primary key", "identified using a foreign key from the owner", "total participation in an identifying relationship", "converted to a strong entity", "stored separately"],
+    "correct": 2,
+    "explanation": "A weak entity depends on an identifying (owner) entity and must totally participate in the identifying relationship."
+  },
+  {
+    "paragraph": "",
+    "question": "Which command makes database changes permanent?",
+    "options": ["ROLLBACK", "SAVEPOINT", "COMMIT", "GRANT", "REVOKE"],
+    "correct": 2,
+    "explanation": "COMMIT finalizes the current transaction and makes changes permanent."
+  },
+  {
+    "paragraph": "",
+    "question": "Cardinality in an ER diagram specifies:",
+    "options": ["number of attributes", "number of entity instances associated via a relationship", "number of tables", "data types", "number of indexes"],
+    "correct": 1,
+    "explanation": "Cardinality defines how many instances of one entity relate to instances of another."
+  },
+  {
+    "paragraph": "",
+    "question": "Which of the following constraints prevents duplicate values in a column (except NULL)?",
+    "options": ["PRIMARY KEY", "UNIQUE", "NOT NULL", "CHECK", "FOREIGN KEY"],
+    "correct": 1,
+    "explanation": "UNIQUE ensures all values in a column are distinct."
+  },
+  {
+    "paragraph": "",
+    "question": "The relational algebra operation that selects specific columns from a relation is:",
+    "options": ["SELECT (sigma)", "PROJECT (pi)", "JOIN", "UNION", "DIVISION"],
+    "correct": 1,
+    "explanation": "PROJECT (π) selects specific attributes/columns."
+  },
+  {
+    "paragraph": "",
+    "question": "Which isolation level prevents dirty reads but allows non-repeatable reads?",
+    "options": ["Read Uncommitted", "Read Committed", "Repeatable Read", "Serializable", "Snapshot"],
+    "correct": 1,
+    "explanation": "Read Committed prevents dirty reads but may see changes from other committed transactions."
+  },
+  {
+    "paragraph": "",
+    "question": "A foreign key:",
+    "options": ["must be unique", "must reference a primary key in another table", "cannot be NULL", "must be indexed", "must be a candidate key"],
+    "correct": 1,
+    "explanation": "A foreign key references the primary key (or candidate key) of another table."
+  },
+  {
+    "paragraph": "",
+    "question": "Which of the following is NOT an aggregate function?",
+    "options": ["COUNT", "SUM", "AVG", "COUNT(*)", "SORT"],
+    "correct": 4,
+    "explanation": "SORT is not a SQL aggregate function."
+  },
+  {
+    "paragraph": "",
+    "question": "The HAVING clause is used with:",
+    "options": ["WHERE", "GROUP BY", "ORDER BY", "JOIN", "LIMIT"],
+    "correct": 1,
+    "explanation": "HAVING filters groups created by GROUP BY."
+  },
+  {
+    "paragraph": "",
+    "question": "Deadlock in a database occurs when:",
+    "options": ["two transactions wait for each other to release locks", "a transaction commits twice", "a query returns no rows", "an index is missing", "a table is dropped"],
+    "correct": 0,
+    "explanation": "Deadlock is a cyclic wait where two or more transactions block each other."
+  },
+  {
+    "paragraph": "",
+    "question": "Which constraint ensures referential integrity between two tables?",
+    "options": ["PRIMARY KEY", "UNIQUE", "FOREIGN KEY", "CHECK", "DEFAULT"],
+    "correct": 2,
+    "explanation": "FOREIGN KEY enforces referential integrity by referencing another table."
+  },
+  {
+    "paragraph": "",
+    "question": "In an ER diagram, a double rectangle represents:",
+    "options": ["weak entity", "strong entity", "relationship", "attribute", "primary key"],
+    "correct": 0,
+    "explanation": "A double rectangle denotes a weak entity set."
+  },
+  {
+    "paragraph": "",
+    "question": "Which SQL keyword removes duplicate rows from a result set?",
+    "options": ["DISTINCT", "UNIQUE", "GROUP BY", "ORDER BY", "FILTER"],
+    "correct": 0,
+    "explanation": "DISTINCT eliminates duplicate rows in query results."
+  },
+  {
+    "paragraph": "",
+    "question": "A view is:",
+    "options": ["a physical copy of a table", "a stored query result", "an index", "a transaction log", "a primary key"],
+    "correct": 1,
+    "explanation": "A view is a virtual table defined by a stored SELECT query."
+  },
+  {
+    "paragraph": "",
+    "question": "Which normal form ensures every determinant is a candidate key?",
+    "options": ["3NF", "BCNF", "2NF", "1NF", "4NF"],
+    "correct": 1,
+    "explanation": "Boyce-Codd Normal Form (BCNF) requires every determinant to be a candidate key."
+  },
+  {
+    "paragraph": "",
+    "question": "The command to undo all changes made in the current transaction is:",
+    "options": ["COMMIT", "ROLLBACK", "SAVEPOINT", "GRANT", "REVOKE"],
+    "correct": 1,
+    "explanation": "ROLLBACK reverts the current transaction."
+  },
+  {
+    "paragraph": "",
+    "question": "Which of the following is a NoSQL database type?",
+    "options": ["Relational", "Document", "Hierarchical (legacy)", "Network (legacy)", "Flat file"],
+    "correct": 1,
+    "explanation": "Document stores (e.g., MongoDB) are a common NoSQL category."
+  },
+  {
+    "paragraph": "",
+    "question": "A composite key is:",
+    "options": ["a key made of two or more columns", "a primary key that is also foreign", "an encrypted key", "a temporary key", "a key with NULL values"],
+    "correct": 0,
+    "explanation": "A composite (concatenated) key consists of multiple columns."
+  },
+  {
+    "paragraph": "",
+    "question": "Which clause filters rows before grouping?",
+    "options": ["HAVING", "WHERE", "ORDER BY", "GROUP BY", "LIMIT"],
+    "correct": 1,
+    "explanation": "WHERE filters individual rows before any grouping occurs."
+  },
+  {
+    "paragraph": "",
+    "question": "Which of the following is an example of a DCL command?",
+    "options": ["CREATE TABLE", "SELECT *", "GRANT", "INSERT INTO", "UPDATE"],
+    "correct": 2,
+    "explanation": "GRANT is a Data Control Language command."
+  }
+]
