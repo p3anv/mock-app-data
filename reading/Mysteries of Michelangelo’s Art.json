@@ -1,0 +1,37 @@
+[
+  {
+    "paragraph": "Over four hundred years after his death, scholars are still travelling the mysteries of Michelangelo's art. Recently one mystery that was revealed was that his famous drawing of a pensive Cleopatra included a hidden drawing of a different Cleopatra on the reverse side. This hidden Cleopatra shows a tormented woman, whose eyes stare out at the viewer. The two images cannot be seen simultaneously, or can they? The images seem to be screaming in horror. The second mystery concerns Michelangelo's architectural plan for the dome of St. Peter's Basilica in Rome. Did he intend for the dome we see today to be the one he suggested in 1558 and 1561? Or did he change his mind and leave the model and decide to elevate the dome in the way it is today? Scholars do not agree on the answer. A third mystery about one of the greatest artists who ever lived was why he destroyed hundreds or thousands of his drawings before he died. Did he feel they were unimportant? Did he want posterity to see only his finished products?",
+    "question": "It can be inferred from the passage that the most unusual aspect of the Cleopatra drawing is that",
+    "options": ["the figure is tormented", "the figure is screaming", "the drawing is backward", "one drawing is hidden", "the figure is clear"],
+    "correct": 3,
+    "explanation": "It is unusual aspect of the Cleopatra drawing that one drawing is hidden in the reverse side."
+  },
+  {
+    "paragraph": "Over four hundred years after his death, scholars are still travelling the mysteries of Michelangelo's art. Recently one mystery that was revealed was that his famous drawing of a pensive Cleopatra included a hidden drawing of a different Cleopatra on the reverse side. This hidden Cleopatra shows a tormented woman, whose eyes stare out at the viewer. The two images cannot be seen simultaneously, or can they? The images seem to be screaming in horror. The second mystery concerns Michelangelo's architectural plan for the dome of St. Peter's Basilica in Rome. Did he intend for the dome we see today to be the one he suggested in 1558 and 1561? Or did he change his mind and leave the model and decide to elevate the dome in the way it is today? Scholars do not agree on the answer. A third mystery about one of the greatest artists who ever lived was why he destroyed hundreds or thousands of his drawings before he died. Did he feel they were unimportant? Did he want posterity to see only his finished products?",
+    "question": "The word 'pensive' (underlined) can best be substituted with",
+    "options": ["angry", "happy", "thoughtful", "tormented", "anxious"],
+    "correct": 2,
+    "explanation": "pensive means thoughtful."
+  },
+  {
+    "paragraph": "Over four hundred years after his death, scholars are still travelling the mysteries of Michelangelo's art. Recently one mystery that was revealed was that his famous drawing of a pensive Cleopatra included a hidden drawing of a different Cleopatra on the reverse side. This hidden Cleopatra shows a tormented woman, whose eyes stare out at the viewer. The two images cannot be seen simultaneously, or can they? The images seem to be screaming in horror. The second mystery concerns Michelangelo's architectural plan for the dome of St. Peter's Basilica in Rome. Did he intend for the dome we see today to be the one he suggested in 1558 and 1561? Or did he change his mind and leave the model and decide to elevate the dome in the way it is today? Scholars do not agree on the answer. A third mystery about one of the greatest artists who ever lived was why he destroyed hundreds or thousands of his drawings before he died. Did he feel they were unimportant? Did he want posterity to see only his finished products?",
+    "question": "The dome of St. Peter's Basilica in the model",
+    "options": ["bears no relation to the one in the model", "is destroyed after the model was built", "is followed the plan of the model", "rises more than the one in the model", "None of the above"],
+    "correct": 4,
+    "explanation": "None of the above."
+  },
+  {
+    "paragraph": "Over four hundred years after his death, scholars are still travelling the mysteries of Michelangelo's art. Recently one mystery that was revealed was that his famous drawing of a pensive Cleopatra included a hidden drawing of a different Cleopatra on the reverse side. This hidden Cleopatra shows a tormented woman, whose eyes stare out at the viewer. The two images cannot be seen simultaneously, or can they? The images seem to be screaming in horror. The second mystery concerns Michelangelo's architectural plan for the dome of St. Peter's Basilica in Rome. Did he intend for the dome we see today to be the one he suggested in 1558 and 1561? Or did he change his mind and leave the model and decide to elevate the dome in the way it is today? Scholars do not agree on the answer. A third mystery about one of the greatest artists who ever lived was why he destroyed hundreds or thousands of his drawings before he died. Did he feel they were unimportant? Did he want posterity to see only his finished products?",
+    "question": "According to the passage, Michelangelo is",
+    "options": ["a private person", "one of the greatest artists in the world", "the most famous architect in Rome", "screaming in horror", "None of the above"],
+    "correct": 1,
+    "explanation": "The passage calls Michelangelo one of the greatest artists who ever lived."
+  },
+  {
+    "paragraph": "Over four hundred years after his death, scholars are still travelling the mysteries of Michelangelo's art. Recently one mystery that was revealed was that his famous drawing of a pensive Cleopatra included a hidden drawing of a different Cleopatra on the reverse side. This hidden Cleopatra shows a tormented woman, whose eyes stare out at the viewer. The two images cannot be seen simultaneously, or can they? The images seem to be screaming in horror. The second mystery concerns Michelangelo's architectural plan for the dome of St. Peter's Basilica in Rome. Did he intend for the dome we see today to be the one he suggested in 1558 and 1561? Or did he change his mind and leave the model and decide to elevate the dome in the way it is today? Scholars do not agree on the answer. A third mystery about one of the greatest artists who ever lived was why he destroyed hundreds or thousands of his drawings before he died. Did he feel they were unimportant? Did he want posterity to see only his finished products?",
+    "question": "Why did Michelangelo destroy so many drawings before he died?",
+    "options": ["Nobody knows", "They were unimportant", "They were only drafts", "He had changed the drawings", "None of the above"],
+    "correct": 0,
+    "explanation": "The author is not clear as to why Michelangelo destroyed his drawings before he died."
+  }
+]

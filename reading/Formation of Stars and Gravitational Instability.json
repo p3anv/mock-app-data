@@ -1,0 +1,37 @@
+[
+  {
+    "paragraph": "One simple physical concept lies behind the formation of the stars: gravitational instability. The concept is not new; Newton first perceived it late in the 17th century. Imagine a uniform, static cloud of gas in space. Imagine then that the gas is somehow disturbed so that one small spherical region becomes a little denser than the gas around it so the small region exerts a slightly stronger gravitational pull because of its greater density and the small region therefore attracts more matter to it and its gravity increases further, causing it to begin to contract. As it contracts its density increases, which increases its gravity even more, so that it picks up even more matter and contracts even further. The process continues until the small region of gas finally forms a gravitationally bound object.",
+    "question": "The phenomenon of the formation of a star is",
+    "options": ["Old", "New", "Only 1", "Only 2", "None of these"],
+    "correct": 0,
+    "explanation": "The phenomenon is the formation of a star, not a new."
+  },
+  {
+    "paragraph": "One simple physical concept lies behind the formation of the stars: gravitational instability. The concept is not new; Newton first perceived it late in the 17th century. Imagine a uniform, static cloud of gas in space. Imagine then that the gas is somehow disturbed so that one small spherical region becomes a little denser than the gas around it so the small region exerts a slightly stronger gravitational pull because of its greater density and the small region therefore attracts more matter to it and its gravity increases further, causing it to begin to contract. As it contracts its density increases, which increases its gravity even more, so that it picks up even more matter and contracts even further. The process continues until the small region of gas finally forms a gravitationally bound object.",
+    "question": "The formation of a star is based on",
+    "options": ["Simple physical concept", "Not new", "Uniform cloud", "All of the above", "None of these"],
+    "correct": 3,
+    "explanation": "Refer 'simple physical concept' 'not new'."
+  },
+  {
+    "paragraph": "One simple physical concept lies behind the formation of the stars: gravitational instability. The concept is not new; Newton first perceived it late in the 17th century. Imagine a uniform, static cloud of gas in space. Imagine then that the gas is somehow disturbed so that one small spherical region becomes a little denser than the gas around it so the small region exerts a slightly stronger gravitational pull because of its greater density and the small region therefore attracts more matter to it and its gravity increases further, causing it to begin to contract. As it contracts its density increases, which increases its gravity even more, so that it picks up even more matter and contracts even further. The process continues until the small region of gas finally forms a gravitationally bound object.",
+    "question": "The author perceives the cloud as",
+    "options": ["Uniform", "Static", "Both 'a' and 'b'", "Only 1", "None of these"],
+    "correct": 2,
+    "explanation": "Underlining 'uniform' and 'static'."
+  },
+  {
+    "paragraph": "One simple physical concept lies behind the formation of the stars: gravitational instability. The concept is not new; Newton first perceived it late in the 17th century. Imagine a uniform, static cloud of gas in space. Imagine then that the gas is somehow disturbed so that one small spherical region becomes a little denser than the gas around it so the small region exerts a slightly stronger gravitational pull because of its greater density and the small region therefore attracts more matter to it and its gravity increases further, causing it to begin to contract. As it contracts its density increases, which increases its gravity even more, so that it picks up even more matter and contracts even further. The process continues until the small region of gas finally forms a gravitationally bound object.",
+    "question": "What does the underlined word 'it' stand for in the passage?",
+    "options": ["Gravitational instability", "Cloud of gas", "Small spherical denser region", "Matter", "None of the above"],
+    "correct": 2,
+    "explanation": "Refers to the 'small spherical region' when it contracts."
+  },
+  {
+    "paragraph": "One simple physical concept lies behind the formation of the stars: gravitational instability. The concept is not new; Newton first perceived it late in the 17th century. Imagine a uniform, static cloud of gas in space. Imagine then that the gas is somehow disturbed so that one small spherical region becomes a little denser than the gas around it so the small region exerts a slightly stronger gravitational pull because of its greater density and the small region therefore attracts more matter to it and its gravity increases further, causing it to begin to contract. As it contracts its density increases, which increases its gravity even more, so that it picks up even more matter and contracts even further. The process continues until the small region of gas finally forms a gravitationally bound object.",
+    "question": "The author provides information that answers which of the following questions? (1) How does the disturbance that changes the cloud from its original static condition? (2) What causes this small region's increasing density? (3) How does this small region's increasing density affect its gravitational field? (4) What is the eventual result of the gradual region's increasing concentration of the small region of gas?",
+    "options": ["Only 1", "Only 2", "Only 3", "1, 2 and 3", "None of the above"],
+    "correct": 2,
+    "explanation": "The reason why the gas is disturbed is not given in the passage."
+  }
+]

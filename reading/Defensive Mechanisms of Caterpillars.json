@@ -1,0 +1,37 @@
+[
+  {
+    "paragraph": "Soft-bodied animals like caterpillars often fall a prey to voracious hunters like birds or reptiles. Despite having no means to 'actively' defend themselves, with weapons like claws or jaws, they have, nevertheless, evolved other equally effective deterrents. A particular species of the caterpillar lives at an altitude of over 2,500 metres in the Himalayas. It uses prominent colours to inform would be predators of its inedibility. In the event that an inexperienced or adventurous bird did eat the caterpillar, it would probably vomit it out soon after, and subsequently desist from attacking similar species in the future. Though this would do the unfortunate victim no good, the species benefits. A rare example of the martyr among animals.",
+    "question": "Caterpillars cannot defend themselves because they",
+    "options": ["are passive animals", "are lazy", "cannot acquire weapons", "have no claws or jaws", "None of these"],
+    "correct": 3,
+    "explanation": "They have no weapons like claws and jaws."
+  },
+  {
+    "paragraph": "Soft-bodied animals like caterpillars often fall a prey to voracious hunters like birds or reptiles. Despite having no means to 'actively' defend themselves, with weapons like claws or jaws, they have, nevertheless, evolved other equally effective deterrents. A particular species of the caterpillar lives at an altitude of over 2,500 metres in the Himalayas. It uses prominent colours to inform would be predators of its inedibility. In the event that an inexperienced or adventurous bird did eat the caterpillar, it would probably vomit it out soon after, and subsequently desist from attacking similar species in the future. Though this would do the unfortunate victim no good, the species benefits. A rare example of the martyr among animals.",
+    "question": "The expression 'other equally effective deterrents' means",
+    "options": ["preventive weapons which have equal effect on others", "mechanism which scares everyone equally well", "preventive equipment which is as effective as something that has been already mentioned in the passage", "deterrents that are as powerful as those the caterpillars have", "None of the above"],
+    "correct": 2,
+    "explanation": "Deterrent is fear-causing thus preventive mechanism."
+  },
+  {
+    "paragraph": "Soft-bodied animals like caterpillars often fall a prey to voracious hunters like birds or reptiles. Despite having no means to 'actively' defend themselves, with weapons like claws or jaws, they have, nevertheless, evolved other equally effective deterrents. A particular species of the caterpillar lives at an altitude of over 2,500 metres in the Himalayas. It uses prominent colours to inform would be predators of its inedibility. In the event that an inexperienced or adventurous bird did eat the caterpillar, it would probably vomit it out soon after, and subsequently desist from attacking similar species in the future. Though this would do the unfortunate victim no good, the species benefits. A rare example of the martyr among animals.",
+    "question": "The Himalayan caterpillar uses prominent colours to",
+    "options": ["warn the predator", "attack the predator", "reveal itself", "defend itself", "None of these"],
+    "correct": 0,
+    "explanation": "It uses prominent colours to inform would-be predators of its inedibility; the caterpillar actually deters its predator."
+  },
+  {
+    "paragraph": "Soft-bodied animals like caterpillars often fall a prey to voracious hunters like birds or reptiles. Despite having no means to 'actively' defend themselves, with weapons like claws or jaws, they have, nevertheless, evolved other equally effective deterrents. A particular species of the caterpillar lives at an altitude of over 2,500 metres in the Himalayas. It uses prominent colours to inform would be predators of its inedibility. In the event that an inexperienced or adventurous bird did eat the caterpillar, it would probably vomit it out soon after, and subsequently desist from attacking similar species in the future. Though this would do the unfortunate victim no good, the species benefits. A rare example of the martyr among animals.",
+    "question": "Experienced birds do not attack the Himalayan caterpillar because they",
+    "options": ["are repelled", "are inedible", "aggressive", "diseased", "repressed"],
+    "correct": 0,
+    "explanation": "Experienced birds do not attack the Himalayan caterpillar because they are repelled/informed of its inedibility."
+  },
+  {
+    "paragraph": "Soft-bodied animals like caterpillars often fall a prey to voracious hunters like birds or reptiles. Despite having no means to 'actively' defend themselves, with weapons like claws or jaws, they have, nevertheless, evolved other equally effective deterrents. A particular species of the caterpillar lives at an altitude of over 2,500 metres in the Himalayas. It uses prominent colours to inform would be predators of its inedibility. In the event that an inexperienced or adventurous bird did eat the caterpillar, it would probably vomit it out soon after, and subsequently desist from attacking similar species in the future. Though this would do the unfortunate victim no good, the species benefits. A rare example of the martyr among animals.",
+    "question": "In the context of the passage, a martyr is one who dies",
+    "options": ["without putting up resistance", "without any gain to oneself", "while defending one's homeland", "to save others", "None of these"],
+    "correct": 3,
+    "explanation": "A martyr is one who dies while saving others."
+  }
+]
